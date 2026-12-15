@@ -319,6 +319,16 @@ body.intro-lock{overflow:hidden}
 .partners-viewport.scrolling .partners-track{justify-content:flex-start;animation:partnersScroll 34s linear infinite}
 .partners-viewport.scrolling:hover .partners-track{animation-play-state:paused}
 @keyframes partnersScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* partenaire outil dans la bande, à côté des clients : filet de séparation, logo sur cartouche clair
+   (le logo Skello est noir, illisible sur le fond) et étiquette dorée. Ajouter un outil = dupliquer un <a class="pt-tool">. */
+.partners-track>a.pt-tool{display:flex;flex-direction:column;align-items:center;gap:10px;line-height:1;position:relative;padding-left:clamp(34px,4.4vw,64px)}
+.partners-track>a.pt-tool::before{content:"";position:absolute;left:0;top:50%;width:1px;height:76px;transform:translateY(-50%);background:linear-gradient(180deg,transparent,rgba(200,169,110,.55),transparent)}
+.pt-cart{display:flex;align-items:center;justify-content:center;padding:12px 18px;background:#F3EEE4;border-radius:3px;transition:transform .35s var(--ease)}
+.partners-track .pt-cart img{height:28px;width:auto;max-height:none;max-width:none;opacity:1}
+.partners-track>a.pt-tool:hover img{transform:none}
+.partners-track>a.pt-tool:hover .pt-cart{transform:translateY(-3px)}
+.pt-tag{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.pt-cart{transition:none}.partners-track>a.pt-tool:hover .pt-cart{transform:none}}
 /* distinction : la preuve que nos leviers tournent d'abord chez nous */
 .partners-award{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,22px);flex-wrap:wrap;margin:clamp(34px,4.4vw,52px) auto 0;max-width:72ch;padding:clamp(18px,2.4vw,24px) clamp(20px,3vw,30px);border:1px solid rgba(200,169,110,.22);border-radius:4px;background:rgba(200,169,110,.045)}
 .partners-award .pa-tag{flex:none;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(200,169,110,.38);border-radius:2px;padding:6px 11px;white-space:nowrap}
@@ -330,22 +340,6 @@ body.intro-lock{overflow:hidden}
 /* en colonne, flex-basis porte sur la HAUTEUR : sans ce correctif le paragraphe
    réserve 320 px de haut et laisse un grand vide sous le texte */
 @media (max-width:620px){.partners-award{flex-direction:column;align-items:flex-start;gap:14px}.partners-award p{flex:0 1 auto;text-align:left}}
-/* partenaires outils : distincts des clients (bande de logos libres) par un cadre, une étiquette
-   et un logo posé sur cartouche clair. Ajouter un partenaire = ajouter un <li class="pt-item">. */
-.partners-tools{margin:clamp(34px,4.4vw,52px) auto 0;max-width:72ch;padding:clamp(20px,2.6vw,28px) clamp(20px,3vw,30px);border:1px solid rgba(200,169,110,.22);border-radius:4px}
-.pt-head{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 clamp(18px,2.4vw,24px);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
-.pt-head::before,.pt-head::after{content:"";display:block;height:1px;width:clamp(22px,5vw,60px);background:linear-gradient(90deg,transparent,var(--accent-muted) 65%,var(--accent))}
-.pt-head::after{background:linear-gradient(90deg,var(--accent),var(--accent-muted) 35%,transparent)}
-.pt-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(18px,2.4vw,26px) clamp(26px,3.4vw,40px)}
-.pt-item{display:flex;align-items:center;gap:clamp(16px,2.2vw,22px);flex:0 1 560px;min-width:0}
-.pt-logo{flex:none;display:flex;align-items:center;justify-content:center;padding:13px 20px;background:#F3EEE4;border-radius:3px;line-height:0;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
-.pt-logo img{display:block;height:30px;width:auto}
-.pt-logo:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(5,4,2,.6)}
-.pt-logo:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
-.pt-item p{flex:1 1 auto;min-width:0;margin:0;text-align:left;font-size:13.5px;line-height:1.7;color:var(--text-secondary)}
-.pt-item p b{color:var(--text-primary);font-weight:400}
-@media (max-width:620px){.pt-item{flex-direction:column;align-items:flex-start;gap:14px}}
-@media (prefers-reduced-motion:reduce){.pt-logo{transition:none}.pt-logo:hover{transform:none}}
 
 /* ====== STORY (Pourquoi SPLICE) ====== */
 .story h2{margin-bottom:34px}
@@ -796,21 +790,14 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
           <a href="https://letzsmile.lu" target="_blank" rel="noopener">
             <img class="wordmark" src="assets/partners/letzsmile.svg" alt="LetzSmile Dental, cabinet dentaire à Strassen" width="268" height="55" loading="lazy" decoding="async">
           </a>
+          <!-- PARTENAIRE OUTIL (pas un client) : cartouche clair + étiquette -->
+          <a class="pt-tool" href="https://www.skello.io/lu" target="_blank" rel="noopener" aria-label="Découvrir Skello (nouvel onglet)" title="Skello, la solution de planning et de gestion d’équipe que nous recommandons aux restaurateurs.">
+            <span class="pt-cart"><img src="assets/partners/skello.svg" alt="Skello" width="108" height="32" loading="lazy" decoding="async"></span>
+            <span class="pt-tag">Partenaire outil</span>
+          </a>
         </div>
         </div>
         <span class="partners-cap r" aria-hidden="true"></span>
-      </div>
-      <!-- PARTENAIRES OUTILS : à distinguer des clients ci-dessus. Pour en ajouter un, dupliquer le <li>. -->
-      <div class="partners-tools reveal d2" role="group" aria-labelledby="ptHead">
-        <p class="pt-head" id="ptHead">Partenaire outil</p>
-        <ul class="pt-list">
-          <li class="pt-item">
-            <a class="pt-logo" href="https://www.skello.io/lu" target="_blank" rel="noopener" aria-label="Découvrir Skello (nouvel onglet)">
-              <img src="assets/partners/skello.svg" alt="Skello" width="108" height="32" loading="lazy" decoding="async">
-            </a>
-            <p><b>Skello</b>, la solution de planning et de gestion d’équipe que nous recommandons aux restaurateurs.</p>
-          </li>
-        </ul>
       </div>
       <div class="partners-award reveal d2">
         <span class="pa-tag">Distinction 2026</span>
@@ -1015,6 +1002,8 @@ form.addEventListener('submit',async e=>{
   }
   addEventListener('resize',apply);
   reduce.addEventListener('change',apply);
+  /* logos en chargement différé : leur vraie largeur n'est connue qu'une fois chargés, on recalcule alors */
+  track.querySelectorAll('img').forEach(i=>{if(!i.complete) i.addEventListener('load',apply,{once:true})});
   if(document.readyState==='complete') apply(); else addEventListener('load',apply);
 })();
 
