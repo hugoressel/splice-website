@@ -23,6 +23,15 @@
 <meta property="og:description" content="Management, service, organisation, marges et ticket moyen : nous formons vos équipes et pilotons la performance de votre restaurant au Luxembourg, sur devis.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://splice-agency.com/pole-gestion.html">
+<link rel="alternate" hreflang="fr" href="https://splice-agency.com/pole-gestion.html">
+<link rel="alternate" hreflang="en" href="https://splice-agency.com/en/pole-gestion.html">
+<link rel="alternate" hreflang="lb" href="https://splice-agency.com/lb/pole-gestion.html">
+<link rel="alternate" hreflang="de" href="https://splice-agency.com/de/pole-gestion.html">
+<link rel="alternate" hreflang="nl" href="https://splice-agency.com/nl/pole-gestion.html">
+<link rel="alternate" hreflang="pt" href="https://splice-agency.com/pt/pole-gestion.html">
+<link rel="alternate" hreflang="es" href="https://splice-agency.com/es/pole-gestion.html">
+<link rel="alternate" hreflang="it" href="https://splice-agency.com/it/pole-gestion.html">
+<link rel="alternate" hreflang="x-default" href="https://splice-agency.com/pole-gestion.html">
 <meta property="og:locale" content="fr_LU">
 <meta property="og:image" content="https://splice-agency.com/assets/og-image-v2.jpg">
 <meta property="og:image:alt" content="SPLICE · Partenaire de croissance des restaurateurs au Luxembourg">
@@ -225,12 +234,27 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
 .pphoto{position:relative;z-index:2;margin:-40px 0 0}
 .pphoto img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:6px;border:1px solid var(--accent-muted);background:var(--panel)}
 @media (max-width:560px){.pphoto{margin-top:-60px}.pphoto img{aspect-ratio:4/3}}
+
+/* ====== BARRE DE LANGUES (toujours visible, au-dessus de la nav) ====== */
+:root{--lang-h:36px}
+html{scroll-padding-top:calc(var(--nav-h) + var(--sub-h,0px) + var(--lang-h) + 10px) !important}
+body{padding-top:var(--lang-h)}
+nav{top:var(--lang-h) !important}
+.subnav{top:calc(var(--nav-h) + var(--lang-h)) !important}
+.lang-bar{position:fixed;top:0;left:0;right:0;height:var(--lang-h);z-index:101;display:flex;align-items:center;justify-content:flex-end;gap:4px;padding:0 40px;background:#0B0A08;border-bottom:1px solid var(--accent-muted)}
+.lang-bar a{display:flex;align-items:center;height:26px;padding:0 10px;border-radius:2px;font-size:12.5px;letter-spacing:.02em;color:var(--text-primary);opacity:.78;transition:opacity .2s,color .2s,background .2s;text-decoration:none}
+.lang-bar a:hover{opacity:1;color:var(--accent)}
+.lang-bar a[aria-current]{opacity:1;color:#0B0A08;background:var(--accent);font-weight:500}
+.lang-bar a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lang-bar .lc{display:none}
+@media (max-width:900px){.lang-bar{justify-content:center;padding:0 8px;gap:2px}.lang-bar .ln{display:none}.lang-bar .lc{display:inline}.lang-bar a{padding:0 9px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
 <div class="env" aria-hidden="true"><div class="env-glow"></div></div>
 
+<div class="lang-bar" role="navigation" aria-label="Langue"><a href="/pole-gestion.html" hreflang="fr" lang="fr" title="Français" aria-current="page"><span class="ln">Français</span><span class="lc">FR</span></a><a href="/en/pole-gestion.html" hreflang="en" lang="en" title="English"><span class="ln">English</span><span class="lc">EN</span></a><a href="/lb/pole-gestion.html" hreflang="lb" lang="lb" title="Lëtzebuergesch"><span class="ln">Lëtzebuergesch</span><span class="lc">LB</span></a><a href="/de/pole-gestion.html" hreflang="de" lang="de" title="Deutsch"><span class="ln">Deutsch</span><span class="lc">DE</span></a><a href="/nl/pole-gestion.html" hreflang="nl" lang="nl" title="Nederlands"><span class="ln">Nederlands</span><span class="lc">NL</span></a><a href="/pt/pole-gestion.html" hreflang="pt" lang="pt" title="Português"><span class="ln">Português</span><span class="lc">PT</span></a><a href="/es/pole-gestion.html" hreflang="es" lang="es" title="Español"><span class="ln">Español</span><span class="lc">ES</span></a><a href="/it/pole-gestion.html" hreflang="it" lang="it" title="Italiano"><span class="ln">Italiano</span><span class="lc">IT</span></a></div>
 <nav>
   <a href="/" class="nav-logo">SPLI<span>CE</span></a>
   <a href="/" class="nav-back">← Retour à l’accueil</a>
