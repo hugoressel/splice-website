@@ -374,6 +374,17 @@ body.intro-lock{overflow:hidden}
 .foot-lux{display:inline-flex;align-items:center;gap:8px}
 .foot-lux .lx-flag{width:14px;height:9px}
 
+/* ====== BARRE DE LANGUES (toujours visible, au-dessus de la nav) ====== */
+:root{--lang-h:36px}
+html{scroll-padding-top:calc(var(--nav-h) + var(--lang-h) + 10px) !important}
+.lang-bar{position:fixed;top:0;left:0;right:0;height:var(--lang-h);z-index:101;display:flex;align-items:center;justify-content:flex-end;gap:4px;padding:0 40px;background:#0B0A08;border-bottom:1px solid var(--accent-muted)}
+.lang-bar a{display:flex;align-items:center;height:26px;padding:0 10px;border-radius:2px;font-size:12.5px;letter-spacing:.02em;color:var(--text-primary);opacity:.78;transition:opacity .2s,color .2s,background .2s}
+.lang-bar a:hover{opacity:1;color:var(--accent)}
+.lang-bar a[aria-current]{opacity:1;color:#0B0A08;background:var(--accent);font-weight:500}
+.lang-bar a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lang-bar .lc{display:none}
+nav{top:var(--lang-h) !important}
+@media (max-width:900px){.lang-bar{justify-content:center;padding:0 8px;gap:2px}.lang-bar .ln{display:none}.lang-bar .lc{display:inline}.lang-bar a{padding:0 9px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em}}
 /* ====== SÉLECTEUR DE LANGUE ====== */
 .lang-sw{position:relative;margin-left:22px}
 .lang-sw summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);padding:8px 4px;border-radius:2px}
@@ -607,6 +618,8 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <div class="env-grain"></div>
 </div>
 
+<div class="lang-bar" role="navigation" aria-label="Lingua"><a href="/" hreflang="fr" lang="fr" title="Français"><span class="ln">Français</span><span class="lc">FR</span></a><a href="/en/" hreflang="en" lang="en" title="English"><span class="ln">English</span><span class="lc">EN</span></a><a href="/lb/" hreflang="lb" lang="lb" title="Lëtzebuergesch"><span class="ln">Lëtzebuergesch</span><span class="lc">LB</span></a><a href="/de/" hreflang="de" lang="de" title="Deutsch"><span class="ln">Deutsch</span><span class="lc">DE</span></a><a href="/nl/" hreflang="nl" lang="nl" title="Nederlands"><span class="ln">Nederlands</span><span class="lc">NL</span></a><a href="/pt/" hreflang="pt" lang="pt" title="Português"><span class="ln">Português</span><span class="lc">PT</span></a><a href="/es/" hreflang="es" lang="es" title="Español"><span class="ln">Español</span><span class="lc">ES</span></a><a href="/it/" hreflang="it" lang="it" title="Italiano" aria-current="page"><span class="ln">Italiano</span><span class="lc">IT</span></a></div>
+
 <!-- NAV -->
 <nav id="nav">
   <a href="#" class="nav-logo">SPLI<span>CE</span></a>
@@ -616,8 +629,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
     <li><a href="#methode">Il metodo</a></li>
     <li><a href="#contact" class="nav-cta">Richiedete la vostra diagnosi</a></li>
   </ul>
-<details class="lang-sw"><summary aria-label="Lingua : Italiano">IT</summary><ul><li><a href="/" hreflang="fr" lang="fr">Français</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/lb/" hreflang="lb" lang="lb">Lëtzebuergesch</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it" aria-current="page">Italiano</a></li></ul></details>
-  <div class="burger" id="burger" aria-label="Menu" role="button" tabindex="0"><span></span><span></span><span></span></div>
+<div class="burger" id="burger" aria-label="Menu" role="button" tabindex="0"><span></span><span></span><span></span></div>
 </nav>
 <div class="nav-mobile" id="navMobile">
   <a href="#leviers">I nostri poli</a>
