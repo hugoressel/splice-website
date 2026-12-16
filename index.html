@@ -18,6 +18,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://splice-agency.com/">
 <meta property="og:locale" content="fr_LU">
+<meta name="geo.region" content="LU">
+<meta name="geo.placename" content="Luxembourg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SPLICE · Agence de croissance · Luxembourg">
 <meta name="twitter:description" content="Deux directeurs de restaurant qui activent les bons leviers pour faire grandir votre établissement. On remplit vos tables.">
@@ -341,6 +343,28 @@ body.intro-lock{overflow:hidden}
    réserve 320 px de haut et laisse un grand vide sous le texte */
 @media (max-width:620px){.partners-award{flex-direction:column;align-items:flex-start;gap:14px}.partners-award p{flex:0 1 auto;text-align:left}}
 
+/* ====== FIERTÉ LUXEMBOURGEOISE ====== */
+.lx{text-align:center;overflow:hidden}
+.lx-head{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}
+.lx-flag{display:inline-flex;flex-direction:column;width:18px;height:12px;border-radius:1px;overflow:hidden;box-shadow:0 0 0 1px rgba(200,169,110,.35)}
+.lx-flag i{flex:1;display:block}
+.lx-flag i:nth-child(1){background:#ED2939}.lx-flag i:nth-child(2){background:#FFFFFF}.lx-flag i:nth-child(3){background:#00A1DE}
+.lx-eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--accent)}
+.lx-title{font-family:'Syne',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,30px);line-height:1.3;max-width:30ch;margin:0 auto clamp(28px,4vw,44px);color:var(--text-primary)}
+.lx-title b{color:var(--accent);font-weight:700}
+.lx-rows{display:grid;gap:12px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.lx-row{display:flex;width:max-content;animation:lxScroll 70s linear infinite}
+.lx-row.rev{animation-direction:reverse;animation-duration:80s}
+.lx-rows:hover .lx-row{animation-play-state:paused}
+.lx-track{display:flex;gap:10px;list-style:none;margin:0;padding:0 10px 0 0}
+.lx-track li{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-secondary);border:1px solid rgba(200,169,110,.22);border-radius:2px;padding:8px 13px;white-space:nowrap}
+.lx-row.rev .lx-track li{color:var(--accent);border-color:rgba(200,169,110,.32);background:rgba(200,169,110,.045)}
+@keyframes lxScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.lx-motto{margin:clamp(26px,3.6vw,40px) 0 0;font-size:13.5px;font-style:italic;color:var(--text-secondary)}
+@media (prefers-reduced-motion:reduce){.lx-rows{-webkit-mask-image:none;mask-image:none}.lx-row{animation:none;width:auto;justify-content:center}.lx-track{flex-wrap:wrap;justify-content:center}.lx-track[aria-hidden]{display:none}}
+.foot-lux{display:inline-flex;align-items:center;gap:8px}
+.foot-lux .lx-flag{width:14px;height:9px}
+
 /* ====== STORY (Pourquoi SPLICE) ====== */
 .story h2{margin-bottom:34px}
 .story-body{max-width:62ch}
@@ -591,7 +615,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <div class="hero-scrim"></div>
   <div class="hero-vignette"></div>
   <div class="hero-content">
-    <div class="hero-kicker mono">Partenaire de croissance des restaurateurs · Luxembourg</div>
+    <div class="hero-kicker mono"><span lang="lb">Moien</span> · Partenaire de croissance des restaurateurs · <span lang="lb">Lëtzebuerg</span></div>
     <h1 class="hero-h1">
       <span class="l"><i>Agence de croissance</i></span>
       <span class="l"><i>pour restaurants</i></span>
@@ -810,6 +834,21 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
 
   <hr class="divider">
 
+  <!-- FIERTÉ LUXEMBOURGEOISE : communes et culture en luxembourgeois (lang="lb"), tricolore discret -->
+  <section id="letzebuerg" class="lx" aria-labelledby="lxTitle">
+    <div class="wrap">
+      <div class="lx-head reveal"><span class="lx-flag" aria-hidden="true"><i></i><i></i><i></i></span><span class="lx-eyebrow" lang="lb">Vun hei, fir hei</span></div>
+      <p class="lx-title reveal d1" id="lxTitle">Une société <b>luxembourgeoise</b>, au service des tables du Grand-Duché.</p>
+      <div class="lx-rows reveal d2">
+        <div class="lx-row "><ul class="lx-track" lang="lb"><li>Lëtzebuerg-Stad</li><li>Esch-Uelzecht</li><li>Schëffleng</li><li>Käerjeng</li><li>Stroossen</li><li>Déifferdeng</li><li>Diddeleng</li><li>Péiteng</li><li>Beetebuerg</li><li>Suessem</li><li>Bartreng</li><li>Mamer</li><li>Ettelbréck</li><li>Dikrech</li><li>Wolz</li><li>Klierf</li><li>Iechternach</li><li>Réimech</li><li>Gréiwemaacher</li></ul><ul class="lx-track" lang="lb" aria-hidden="true"><li>Lëtzebuerg-Stad</li><li>Esch-Uelzecht</li><li>Schëffleng</li><li>Käerjeng</li><li>Stroossen</li><li>Déifferdeng</li><li>Diddeleng</li><li>Péiteng</li><li>Beetebuerg</li><li>Suessem</li><li>Bartreng</li><li>Mamer</li><li>Ettelbréck</li><li>Dikrech</li><li>Wolz</li><li>Klierf</li><li>Iechternach</li><li>Réimech</li><li>Gréiwemaacher</li></ul></div>
+        <div class="lx-row rev"><ul class="lx-track" lang="lb"><li>Minett</li><li>Éislek</li><li>Musel</li><li>Gutland</li><li>Schueberfouer</li><li>Crémant</li><li>Gromperekichelcher</li><li>Bouneschlupp</li><li>Judd mat Gaardebounen</li><li>Kachkéis</li><li>Rieslingspaschtéit</li><li>Quetschentaart</li><li>Kniddelen</li><li>Fierkelsjelli</li></ul><ul class="lx-track" lang="lb" aria-hidden="true"><li>Minett</li><li>Éislek</li><li>Musel</li><li>Gutland</li><li>Schueberfouer</li><li>Crémant</li><li>Gromperekichelcher</li><li>Bouneschlupp</li><li>Judd mat Gaardebounen</li><li>Kachkéis</li><li>Rieslingspaschtéit</li><li>Quetschentaart</li><li>Kniddelen</li><li>Fierkelsjelli</li></ul></div>
+      </div>
+      <p class="lx-motto reveal d3" lang="lb">« Mir wëlle bleiwe wat mir sinn. »</p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
   <!-- CONTACT -->
   <section class="cta" id="contact">
     <div class="wrap">
@@ -840,14 +879,14 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
           <label class="form-consent"><input type="checkbox" name="consent" required> J’accepte que SPLICE me recontacte au sujet de ma demande. <a href="/confidentialite.html" target="_blank" rel="noopener">Confidentialité</a></label>
           <button type="submit" class="btn btn-primary">Demander mon diagnostic</button>
         </div>
-        <div class="form-msg form-success">Reçu. On revient vers vous sous 24h.</div>
+        <div class="form-msg form-success">Reçu, <span lang="lb">merci villmools</span>. On revient vers vous sous 24h.</div>
         <div class="form-msg form-error">L’envoi n’a pas abouti. Écrivez-nous directement à contact@splice-agency.com.</div>
       </form>
       <div class="contact-alt reveal d3">
         <a href="mailto:contact@splice-agency.com">✉ contact@splice-agency.com</a>
         <a href="https://wa.me/352621229300?text=Bonjour%20SPLICE%2C%20je%20vous%20contacte%20depuis%20la%20page%20Accueil." target="_blank" rel="noopener" data-source="contact-section"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp +352 621 229 300</a>
       </div>
-      <p class="cta-note reveal d3">Sans engagement · Réponse sous 24h · Luxembourg</p>
+      <p class="cta-note reveal d3">Sans engagement · Réponse sous 24h · Société luxembourgeoise</p>
     </div>
   </section>
 </main>
@@ -859,7 +898,8 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   </div>
   <div class="footer-right">
     <a href="https://www.instagram.com/splice_lux/" target="_blank" rel="noopener">@splice_lux</a> · <a href="mailto:contact@splice-agency.com">contact@splice-agency.com</a> · <a href="https://wa.me/352621229300?text=Bonjour%20SPLICE%2C%20je%20vous%20contacte%20depuis%20la%20page%20Accueil." target="_blank" rel="noopener" data-source="footer">WhatsApp +352 621 229 300</a> · <a href="/confidentialite.html">Confidentialité</a> · <a href="/mentions-legales.html">Mentions légales</a><br>
-    © 2026 SPLICE · Luxembourg · Hugo &amp; Dylan associés
+    <span class="foot-lux"><span class="lx-flag" aria-hidden="true"><i></i><i></i><i></i></span><span lang="lb">Mat vill Léift aus Lëtzebuerg</span></span><br>
+    © 2026 SPLICE · Société luxembourgeoise · Hugo &amp; Dylan associés
   </div>
 </footer>
 
