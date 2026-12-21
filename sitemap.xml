@@ -73,12 +73,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://splice-agency.com/pole-produit.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://splice-agency.com/mentions-legales.html</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>yearly</changefreq>
@@ -98,12 +92,6 @@
   </url>
   <url>
     <loc>https://splice-agency.com/en/pole-gestion.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://splice-agency.com/en/pole-produit.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -139,12 +127,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://splice-agency.com/lb/pole-produit.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://splice-agency.com/lb/creation-site-restaurant-luxembourg.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -170,12 +152,6 @@
   </url>
   <url>
     <loc>https://splice-agency.com/de/pole-gestion.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://splice-agency.com/de/pole-produit.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -211,12 +187,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://splice-agency.com/nl/pole-produit.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://splice-agency.com/nl/creation-site-restaurant-luxembourg.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -242,12 +212,6 @@
   </url>
   <url>
     <loc>https://splice-agency.com/pt/pole-gestion.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://splice-agency.com/pt/pole-produit.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -283,12 +247,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://splice-agency.com/es/pole-produit.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://splice-agency.com/es/creation-site-restaurant-luxembourg.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -314,12 +272,6 @@
   </url>
   <url>
     <loc>https://splice-agency.com/it/pole-gestion.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://splice-agency.com/it/pole-produit.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

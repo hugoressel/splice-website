@@ -518,6 +518,7 @@ nav{top:var(--lang-h) !important}
 
 /* ====== LEVIERS (pôles) ====== */
 .lev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:52px}
+.lev-grid>.lev:last-child:nth-child(odd){grid-column:1/-1}
 /* La carte entière est le lien vers le pôle. --pole teinte le halo, le numéro géant
    et l'icône ; la structure (bordure, filet, textes, prix, flèche) reste à l'or de la marque. */
 .lev{--pole:var(--accent);--pole-rgb:200,169,110;
@@ -791,7 +792,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <section id="leviers">
     <div class="wrap">
       <div class="s-label reveal">Nos pôles</div>
-      <h2 class="s-title reveal d1">Quatre pôles. Une seule mission :<br>faire grandir votre établissement.</h2>
+      <h2 class="s-title reveal d1">Trois pôles. Une seule mission :<br>faire grandir votre établissement.</h2>
       <p class="s-sub reveal d2">On active seulement ce dont votre établissement a besoin, dans l’ordre qui a du sens pour vous. Prix d’entrée affichés, devis précis après diagnostic.</p>
       <div class="lev-grid">
         <a class="lev p01 reveal d1" href="pole-digital.html" aria-label="Pôle 01 · Visibilité &amp; présence">
@@ -836,21 +837,6 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
           </div>
           <div class="lev-foot">
             <span class="lev-devis">À partir de<strong>2&nbsp;200&nbsp;€<em>&nbsp;HT /mois</em></strong></span>
-            <span class="lev-go" aria-hidden="true">→</span>
-          </div>
-        </a>
-        <a class="lev p04 reveal d1" href="pole-produit.html" aria-label="Pôle 04 · Produit &amp; rentabilité">
-          <div class="lev-bignum">04</div>
-          <div class="lev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 8V6"/><circle cx="12" cy="4.5" r="1"/></svg></div>
-          <div class="num">Pôle 04</div>
-          <h3>Produit &amp; rentabilité</h3>
-          <div class="lev-tech">Offre</div>
-          <div class="lev-kicker">Remettre de la régularité dans ce que vous vendez et de la marge dans vos prix, produit après produit.</div>
-          <div class="lev-svc">
-            <span>Audit produit</span><span>Régularité</span><span>Architecture de l’offre</span><span>Marges par produit</span><span>Coûts de revient</span><span>Process standardisés</span><span>Contrôle qualité</span>
-          </div>
-          <div class="lev-foot">
-            <span class="lev-devis"><strong>Sur devis</strong></span>
             <span class="lev-go" aria-hidden="true">→</span>
           </div>
         </a>

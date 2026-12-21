@@ -518,6 +518,7 @@ nav{top:var(--lang-h) !important}
 
 /* ====== LEVIERS (pôles) ====== */
 .lev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:52px}
+.lev-grid>.lev:last-child:nth-child(odd){grid-column:1/-1}
 /* La carte entière est le lien vers le pôle. --pole teinte le halo, le numéro géant
    et l'icône ; la structure (bordure, filet, textes, prix, flèche) reste à l'or de la marque. */
 .lev{--pole:var(--accent);--pole-rgb:200,169,110;
@@ -791,7 +792,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <section id="leviers">
     <div class="wrap">
       <div class="s-label reveal">I nostri poli</div>
-      <h2 class="s-title reveal d1">Quattro poli. Una sola missione:<br>far crescere il vostro locale.</h2>
+      <h2 class="s-title reveal d1">Tre poli. Una sola missione:<br>far crescere il vostro locale.</h2>
       <p class="s-sub reveal d2">Attiviamo solo ciò di cui il vostro locale ha bisogno, nell’ordine che ha senso per voi. Prezzi di partenza indicati, preventivo preciso dopo la diagnosi.</p>
       <div class="lev-grid">
         <a class="lev p01 reveal d1" href="/it/pole-digital.html" aria-label="Polo 01 · Visibilità &amp; presenza">
@@ -836,21 +837,6 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
           </div>
           <div class="lev-foot">
             <span class="lev-devis">A partire da<strong>2&nbsp;200&nbsp;€<em>&nbsp;IVA escl. /mese</em></strong></span>
-            <span class="lev-go" aria-hidden="true">→</span>
-          </div>
-        </a>
-        <a class="lev p04 reveal d1" href="/it/pole-produit.html" aria-label="Polo 04 · Prodotto &amp; redditività">
-          <div class="lev-bignum">04</div>
-          <div class="lev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 8V6"/><circle cx="12" cy="4.5" r="1"/></svg></div>
-          <div class="num">Polo 04</div>
-          <h3>Prodotto &amp; redditività</h3>
-          <div class="lev-tech">Offerta</div>
-          <div class="lev-kicker">Riportare costanza in ciò che vendete e margine nei vostri prezzi, prodotto dopo prodotto.</div>
-          <div class="lev-svc">
-            <span>Audit prodotto</span><span>Costanza</span><span>Architettura dell’offerta</span><span>Margini per prodotto</span><span>Costi di produzione</span><span>Procedure standardizzate</span><span>Controllo qualità</span>
-          </div>
-          <div class="lev-foot">
-            <span class="lev-devis"><strong>Su preventivo</strong></span>
             <span class="lev-go" aria-hidden="true">→</span>
           </div>
         </a>

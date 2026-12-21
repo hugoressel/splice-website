@@ -518,6 +518,7 @@ nav{top:var(--lang-h) !important}
 
 /* ====== LEVIERS (pôles) ====== */
 .lev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:52px}
+.lev-grid>.lev:last-child:nth-child(odd){grid-column:1/-1}
 /* La carte entière est le lien vers le pôle. --pole teinte le halo, le numéro géant
    et l'icône ; la structure (bordure, filet, textes, prix, flèche) reste à l'or de la marque. */
 .lev{--pole:var(--accent);--pole-rgb:200,169,110;
@@ -791,7 +792,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <section id="leviers">
     <div class="wrap">
       <div class="s-label reveal">Unsere Bereiche</div>
-      <h2 class="s-title reveal d1">Vier Bereiche. Eine einzige Mission:<br>Ihren Betrieb wachsen lassen.</h2>
+      <h2 class="s-title reveal d1">Drei Bereiche. Eine einzige Mission:<br>Ihren Betrieb wachsen lassen.</h2>
       <p class="s-sub reveal d2">Wir aktivieren nur, was Ihr Betrieb braucht, in der Reihenfolge, die für Sie Sinn ergibt. Einstiegspreise offen angegeben, genaues Angebot nach der Diagnose.</p>
       <div class="lev-grid">
         <a class="lev p01 reveal d1" href="/de/pole-digital.html" aria-label="Bereich 01 · Sichtbarkeit &amp; Präsenz">
@@ -836,21 +837,6 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
           </div>
           <div class="lev-foot">
             <span class="lev-devis">Ab<strong>2&nbsp;200&nbsp;€<em>&nbsp;netto /Monat</em></strong></span>
-            <span class="lev-go" aria-hidden="true">→</span>
-          </div>
-        </a>
-        <a class="lev p04 reveal d1" href="/de/pole-produit.html" aria-label="Bereich 04 · Produkt &amp; Rentabilität">
-          <div class="lev-bignum">04</div>
-          <div class="lev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 8V6"/><circle cx="12" cy="4.5" r="1"/></svg></div>
-          <div class="num">Bereich 04</div>
-          <h3>Produkt &amp; Rentabilität</h3>
-          <div class="lev-tech">Angebot</div>
-          <div class="lev-kicker">Beständigkeit zurück in das bringen, was Sie verkaufen, und Marge zurück in Ihre Preise, Produkt für Produkt.</div>
-          <div class="lev-svc">
-            <span>Produkt-Audit</span><span>Beständigkeit</span><span>Angebotsarchitektur</span><span>Margen pro Produkt</span><span>Selbstkosten</span><span>Standardisierte Abläufe</span><span>Qualitätskontrolle</span>
-          </div>
-          <div class="lev-foot">
-            <span class="lev-devis"><strong>Nach Angebot</strong></span>
             <span class="lev-go" aria-hidden="true">→</span>
           </div>
         </a>

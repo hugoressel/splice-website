@@ -518,6 +518,7 @@ nav{top:var(--lang-h) !important}
 
 /* ====== LEVIERS (pôles) ====== */
 .lev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:52px}
+.lev-grid>.lev:last-child:nth-child(odd){grid-column:1/-1}
 /* La carte entière est le lien vers le pôle. --pole teinte le halo, le numéro géant
    et l'icône ; la structure (bordure, filet, textes, prix, flèche) reste à l'or de la marque. */
 .lev{--pole:var(--accent);--pole-rgb:200,169,110;
@@ -791,7 +792,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <section id="leviers">
     <div class="wrap">
       <div class="s-label reveal">Eis Beräicher</div>
-      <h2 class="s-title reveal d1">Véier Beräicher. Eng eenzeg Missioun:<br>Äre Betrib wuessen ze loossen.</h2>
+      <h2 class="s-title reveal d1">Dräi Beräicher. Eng eenzeg Missioun:<br>Äre Betrib wuessen ze loossen.</h2>
       <p class="s-sub reveal d2">Mir aktivéieren nëmmen dat, wat Äre Betrib brauch, an där Reiefolleg, déi fir Iech Sënn mécht. Ufankspräisser ugewisen, genauen Devis no der Diagnos.</p>
       <div class="lev-grid">
         <a class="lev p01 reveal d1" href="/lb/pole-digital.html" aria-label="Beräich 01 · Visibilitéit &amp; Präsenz">
@@ -836,21 +837,6 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
           </div>
           <div class="lev-foot">
             <span class="lev-devis">Ab<strong>2&nbsp;200&nbsp;€<em>&nbsp;HTVA /Mount</em></strong></span>
-            <span class="lev-go" aria-hidden="true">→</span>
-          </div>
-        </a>
-        <a class="lev p04 reveal d1" href="/lb/pole-produit.html" aria-label="Beräich 04 · Produkt &amp; Rentabilitéit">
-          <div class="lev-bignum">04</div>
-          <div class="lev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 8V6"/><circle cx="12" cy="4.5" r="1"/></svg></div>
-          <div class="num">Beräich 04</div>
-          <h3>Produkt &amp; Rentabilitéit</h3>
-          <div class="lev-tech">Offer</div>
-          <div class="lev-kicker">Erëm Regelméissegkeet an dat, wat Dir verkaaft, a Marge an Är Präisser bréngen, Produkt fir Produkt.</div>
-          <div class="lev-svc">
-            <span>Produktaudit</span><span>Regelméissegkeet</span><span>Opbau vun der Offer</span><span>Marge pro Produkt</span><span>Gestéiungskäschten</span><span>Standardiséiert Prozesser</span><span>Qualitéitskontroll</span>
-          </div>
-          <div class="lev-foot">
-            <span class="lev-devis"><strong>Op Devis</strong></span>
             <span class="lev-go" aria-hidden="true">→</span>
           </div>
         </a>

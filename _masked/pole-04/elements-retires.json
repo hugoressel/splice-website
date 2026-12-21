@@ -1,0 +1,346 @@
+{
+ "index.html": [
+  {
+   "quoi": "carte pôle 04",
+   "html": "\n        <a class=\"lev p04 reveal d1\" href=\"pole-produit.html\" aria-label=\"Pôle 04 · Produit &amp; rentabilité\">\n          <div class=\"lev-bignum\">04</div>\n          <div class=\"lev-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18h18\"/><path d=\"M5 18a7 7 0 0 1 14 0\"/><path d=\"M12 8V6\"/><circle cx=\"12\" cy=\"4.5\" r=\"1\"/></svg></div>\n          <div class=\"num\">Pôle 04</div>\n          <h3>Produit &amp; rentabilité</h3>\n          <div class=\"lev-tech\">Offre</div>\n          <div class=\"lev-kicker\">Remettre de la régularité dans ce que vous vendez et de la marge dans vos prix, produit après produit.</div>\n          <div class=\"lev-svc\">\n            <span>Audit produit</span><span>Régularité</span><span>Architecture de l’offre</span><span>Marges par produit</span><span>Coûts de revient</span><span>Process standardisés</span><span>Contrôle qualité</span>\n          </div>\n          <div class=\"lev-foot\">\n            <span class=\"lev-devis\"><strong>Sur devis</strong></span>\n            <span class=\"lev-go\" aria-hidden=\"true\">→</span>\n          </div>\n        </a>"
+  }
+ ],
+ "pole-digital.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"pole-produit.html\">\n        <div class=\"bn mono\">Pôle 04</div>\n        <h3>Produit &amp; rentabilité</h3>\n        <p>Rendre votre offre visible en ligne, c’est bien. Qu’elle soit tenue au quotidien et qu’elle fasse la marge, c’est le pôle Produit.</p>\n        <span class=\"lk\">Découvrir le pôle Produit &amp; rentabilité <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">La rentabilité de l’offre, les marges par prestation, les prix de revient et les fiches de coûts de production relèvent du <a href=\"pole-produit.html\" class=\"gold\">pôle Produit &amp; rentabilité</a>.</p>"
+  }
+ ],
+ "pole-contenu.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"pole-produit.html\">\n        <div class=\"bn mono\">Pôle 04</div>\n        <h3>Produit &amp; rentabilité</h3>\n        <p>Filmer une offre irrégulière, c’est promettre ce que vous ne tenez pas. Régularité, prix et marge se règlent d’abord dans le produit.</p>\n        <span class=\"lk\">Découvrir le pôle Produit &amp; rentabilité <span>→</span></span>\n      </a>"
+  }
+ ],
+ "pole-gestion.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"pole-produit.html\">\n        <div class=\"bn mono\">Pôle 04</div>\n        <h3>Produit &amp; rentabilité</h3>\n        <p>Le terrain vend l’offre, encore faut-il qu’elle rapporte. Prix, régularité de la prestation et marge par produit : c’est le pôle Produit.</p>\n        <span class=\"lk\">Découvrir le pôle Produit &amp; rentabilité <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">La rentabilité de votre offre, les marges par produit ou prestation, la politique de prix et les coûts de revient relèvent du <a href=\"pole-produit.html\" class=\"gold\">pôle Produit &amp; rentabilité</a>.</p>"
+  }
+ ],
+ "creation-site-restaurant-luxembourg.html": [
+  {
+   "quoi": "ligne renvoi pôle 04",
+   "html": "\n          <li>La rentabilité de l’offre, les prix, les marges et le calcul des coûts : pôle <a href=\"/pole-produit.html\" class=\"gold\">Produit</a></li>"
+  }
+ ],
+ "en/index.html": [
+  {
+   "quoi": "carte pôle 04",
+   "html": "\n        <a class=\"lev p04 reveal d1\" href=\"/en/pole-produit.html\" aria-label=\"Pillar 04 · Product &amp; profitability\">\n          <div class=\"lev-bignum\">04</div>\n          <div class=\"lev-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18h18\"/><path d=\"M5 18a7 7 0 0 1 14 0\"/><path d=\"M12 8V6\"/><circle cx=\"12\" cy=\"4.5\" r=\"1\"/></svg></div>\n          <div class=\"num\">Pillar 04</div>\n          <h3>Product &amp; profitability</h3>\n          <div class=\"lev-tech\">Offer</div>\n          <div class=\"lev-kicker\">Bring consistency back to what you sell and margin back to your prices, product by product.</div>\n          <div class=\"lev-svc\">\n            <span>Product audit</span><span>Consistency</span><span>Offer architecture</span><span>Margin per product</span><span>Cost prices</span><span>Standardised processes</span><span>Quality control</span>\n          </div>\n          <div class=\"lev-foot\">\n            <span class=\"lev-devis\"><strong>Quote on request</strong></span>\n            <span class=\"lev-go\" aria-hidden=\"true\">→</span>\n          </div>\n        </a>"
+  }
+ ],
+ "en/pole-digital.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/en/pole-produit.html\">\n        <div class=\"bn mono\">Pillar 04</div>\n        <h3>Product &amp; profitability</h3>\n        <p>Making your offer visible online is good. Making sure it is delivered consistently every day and turns a profit is the job of the Product pillar.</p>\n        <span class=\"lk\">Discover the Product &amp; profitability pillar <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">Offer profitability, margin per service, cost prices and production cost sheets belong to the <a href=\"/en/pole-produit.html\" class=\"gold\">Product &amp; profitability pillar</a>.</p>"
+  }
+ ],
+ "en/pole-contenu.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/en/pole-produit.html\">\n        <div class=\"bn mono\">Pillar 04</div>\n        <h3>Product &amp; profitability</h3>\n        <p>Filming an inconsistent offer means promising what you cannot deliver. Consistency, pricing and margin are fixed in the product first.</p>\n        <span class=\"lk\">Discover the Product &amp; profitability pillar <span>→</span></span>\n      </a>"
+  }
+ ],
+ "en/pole-gestion.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/en/pole-produit.html\">\n        <div class=\"bn mono\">Pillar 04</div>\n        <h3>Product &amp; profitability</h3>\n        <p>The front line sells the offer, but it still has to pay off. Pricing, consistency of delivery and margin per product: that is the Product pillar.</p>\n        <span class=\"lk\">Discover the Product &amp; profitability pillar <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">The profitability of your offer, margins per product or service, pricing policy and unit costs belong to the <a href=\"/en/pole-produit.html\" class=\"gold\">Product &amp; profitability pillar</a>.</p>"
+  }
+ ],
+ "en/creation-site-restaurant-luxembourg.html": [
+  {
+   "quoi": "ligne renvoi pôle 04",
+   "html": "\n          <li>Offer profitability, pricing, margins and cost calculation: <a href=\"/en/pole-produit.html\" class=\"gold\">Product</a> pillar</li>"
+  }
+ ],
+ "lb/index.html": [
+  {
+   "quoi": "carte pôle 04",
+   "html": "\n        <a class=\"lev p04 reveal d1\" href=\"/lb/pole-produit.html\" aria-label=\"Beräich 04 · Produkt &amp; Rentabilitéit\">\n          <div class=\"lev-bignum\">04</div>\n          <div class=\"lev-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18h18\"/><path d=\"M5 18a7 7 0 0 1 14 0\"/><path d=\"M12 8V6\"/><circle cx=\"12\" cy=\"4.5\" r=\"1\"/></svg></div>\n          <div class=\"num\">Beräich 04</div>\n          <h3>Produkt &amp; Rentabilitéit</h3>\n          <div class=\"lev-tech\">Offer</div>\n          <div class=\"lev-kicker\">Erëm Regelméissegkeet an dat, wat Dir verkaaft, a Marge an Är Präisser bréngen, Produkt fir Produkt.</div>\n          <div class=\"lev-svc\">\n            <span>Produktaudit</span><span>Regelméissegkeet</span><span>Opbau vun der Offer</span><span>Marge pro Produkt</span><span>Gestéiungskäschten</span><span>Standardiséiert Prozesser</span><span>Qualitéitskontroll</span>\n          </div>\n          <div class=\"lev-foot\">\n            <span class=\"lev-devis\"><strong>Op Devis</strong></span>\n            <span class=\"lev-go\" aria-hidden=\"true\">→</span>\n          </div>\n        </a>"
+  }
+ ],
+ "lb/pole-digital.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/lb/pole-produit.html\">\n        <div class=\"bn mono\">Beräich 04</div>\n        <h3>Produkt &amp; Rentabilitéit</h3>\n        <p>Är Offer online siichtbar maachen, dat ass gutt. Datt se am Alldag gehale gëtt an d’Marge bréngt, dat ass de Beräich Produkt.</p>\n        <span class=\"lk\">De Beräich Produkt &amp; Rentabilitéit entdecken <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">D’Rentabilitéit vun der Offer, d’Marge pro Leeschtung, d’Gestéiungskäschten an d’Käschtefiche vun der Produktioun gehéieren zum <a href=\"/lb/pole-produit.html\" class=\"gold\">Beräich Produkt &amp; Rentabilitéit</a>.</p>"
+  }
+ ],
+ "lb/pole-contenu.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/lb/pole-produit.html\">\n        <div class=\"bn mono\">Beräich 04</div>\n        <h3>Produkt &amp; Rentabilitéit</h3>\n        <p>Eng Offer filmen, déi net regelméisseg ass, heescht eppes verspriechen, wat Dir net haalt. Regelméissegkeet, Präisser a Marge ginn als éischt beim Produkt geléist.</p>\n        <span class=\"lk\">De Beräich Produkt &amp; Rentabilitéit entdecken <span>→</span></span>\n      </a>"
+  }
+ ],
+ "lb/pole-gestion.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/lb/pole-produit.html\">\n        <div class=\"bn mono\">Beräich 04</div>\n        <h3>Produkt &amp; Rentabilitéit</h3>\n        <p>Um Terrain gëtt d’Offer verkaaft, mee si muss och eppes abréngen. Präisser, Regelméissegkeet vun der Leeschtung a Marge pro Produkt: dat ass de Beräich Produkt.</p>\n        <span class=\"lk\">De Beräich Produkt &amp; Rentabilitéit entdecken <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">D’Rentabilitéit vun Ärer Offer, d’Marge pro Produkt oder Leeschtung, d’Präispolitik an d’Gestehungskäschte gehéieren zum <a href=\"/lb/pole-produit.html\" class=\"gold\">Beräich Produkt &amp; Rentabilitéit</a>.</p>"
+  }
+ ],
+ "lb/creation-site-restaurant-luxembourg.html": [
+  {
+   "quoi": "ligne renvoi pôle 04",
+   "html": "\n          <li>D’Rentabilitéit vun der Offer, d’Präisser, d’Margen an d’Käschtekalkulatioun: Beräich <a href=\"/lb/pole-produit.html\" class=\"gold\">Produkt</a></li>"
+  }
+ ],
+ "de/index.html": [
+  {
+   "quoi": "carte pôle 04",
+   "html": "\n        <a class=\"lev p04 reveal d1\" href=\"/de/pole-produit.html\" aria-label=\"Bereich 04 · Produkt &amp; Rentabilität\">\n          <div class=\"lev-bignum\">04</div>\n          <div class=\"lev-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18h18\"/><path d=\"M5 18a7 7 0 0 1 14 0\"/><path d=\"M12 8V6\"/><circle cx=\"12\" cy=\"4.5\" r=\"1\"/></svg></div>\n          <div class=\"num\">Bereich 04</div>\n          <h3>Produkt &amp; Rentabilität</h3>\n          <div class=\"lev-tech\">Angebot</div>\n          <div class=\"lev-kicker\">Beständigkeit zurück in das bringen, was Sie verkaufen, und Marge zurück in Ihre Preise, Produkt für Produkt.</div>\n          <div class=\"lev-svc\">\n            <span>Produkt-Audit</span><span>Beständigkeit</span><span>Angebotsarchitektur</span><span>Margen pro Produkt</span><span>Selbstkosten</span><span>Standardisierte Abläufe</span><span>Qualitätskontrolle</span>\n          </div>\n          <div class=\"lev-foot\">\n            <span class=\"lev-devis\"><strong>Nach Angebot</strong></span>\n            <span class=\"lev-go\" aria-hidden=\"true\">→</span>\n          </div>\n        </a>"
+  }
+ ],
+ "de/pole-digital.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/de/pole-produit.html\">\n        <div class=\"bn mono\">Bereich 04</div>\n        <h3>Produkt &amp; Rentabilität</h3>\n        <p>Ihr Angebot online sichtbar zu machen, ist gut. Dass es im Alltag gehalten wird und Marge bringt, ist Sache des Bereichs Produkt.</p>\n        <span class=\"lk\">Zum Bereich Produkt &amp; Rentabilität <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">Die Rentabilität des Angebots, die Margen pro Leistung, die Selbstkosten und die Kalkulationsblätter gehören in den <a href=\"/de/pole-produit.html\" class=\"gold\">Bereich Produkt &amp; Rentabilität</a>.</p>"
+  }
+ ],
+ "de/pole-contenu.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/de/pole-produit.html\">\n        <div class=\"bn mono\">Bereich 04</div>\n        <h3>Produkt &amp; Rentabilität</h3>\n        <p>Ein Angebot zu filmen, das nicht beständig ist, heißt etwas zu versprechen, was Sie nicht halten. Beständigkeit, Preise und Marge werden zuerst im Produkt geklärt.</p>\n        <span class=\"lk\">Zum Bereich Produkt &amp; Rentabilität <span>→</span></span>\n      </a>"
+  }
+ ],
+ "de/pole-gestion.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/de/pole-produit.html\">\n        <div class=\"bn mono\">Bereich 04</div>\n        <h3>Produkt &amp; Rentabilität</h3>\n        <p>Vor Ort wird das Angebot verkauft, aber es muss sich auch rechnen. Preise, gleichbleibende Leistung und Marge pro Produkt: Das ist der Bereich Produkt.</p>\n        <span class=\"lk\">Bereich Produkt &amp; Rentabilität entdecken <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">Die Rentabilität Ihres Angebots, die Margen pro Produkt oder Leistung, die Preispolitik und die Selbstkosten gehören zum <a href=\"/de/pole-produit.html\" class=\"gold\">Bereich Produkt &amp; Rentabilität</a>.</p>"
+  }
+ ],
+ "de/creation-site-restaurant-luxembourg.html": [
+  {
+   "quoi": "ligne renvoi pôle 04",
+   "html": "\n          <li>Die Rentabilität des Leistungsangebots, Preise, Margen und Kostenkalkulation: Bereich <a href=\"/de/pole-produit.html\" class=\"gold\">Produkt</a></li>"
+  }
+ ],
+ "nl/index.html": [
+  {
+   "quoi": "carte pôle 04",
+   "html": "\n        <a class=\"lev p04 reveal d1\" href=\"/nl/pole-produit.html\" aria-label=\"Pijler 04 · Product &amp; rendabiliteit\">\n          <div class=\"lev-bignum\">04</div>\n          <div class=\"lev-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18h18\"/><path d=\"M5 18a7 7 0 0 1 14 0\"/><path d=\"M12 8V6\"/><circle cx=\"12\" cy=\"4.5\" r=\"1\"/></svg></div>\n          <div class=\"num\">Pijler 04</div>\n          <h3>Product &amp; rendabiliteit</h3>\n          <div class=\"lev-tech\">Aanbod</div>\n          <div class=\"lev-kicker\">Constante kwaliteit in wat u verkoopt en marge in uw prijzen, product na product.</div>\n          <div class=\"lev-svc\">\n            <span>Productaudit</span><span>Constante kwaliteit</span><span>Opbouw van het aanbod</span><span>Marges per product</span><span>Kostprijzen</span><span>Gestandaardiseerde processen</span><span>Kwaliteitscontrole</span>\n          </div>\n          <div class=\"lev-foot\">\n            <span class=\"lev-devis\"><strong>Op offerte</strong></span>\n            <span class=\"lev-go\" aria-hidden=\"true\">→</span>\n          </div>\n        </a>"
+  }
+ ],
+ "nl/pole-digital.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/nl/pole-produit.html\">\n        <div class=\"bn mono\">Pijler 04</div>\n        <h3>Product &amp; rendabiliteit</h3>\n        <p>Uw aanbod online zichtbaar maken is goed. Zorgen dat het dag in dag uit waargemaakt wordt en marge oplevert, dat is de pijler Product.</p>\n        <span class=\"lk\">Ontdek de pijler Product &amp; rendabiliteit <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">De rendabiliteit van het aanbod, de marges per dienst, de kostprijzen en de kostprijsberekeningen horen bij de <a href=\"/nl/pole-produit.html\" class=\"gold\">pijler Product &amp; rendabiliteit</a>.</p>"
+  }
+ ],
+ "nl/pole-contenu.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/nl/pole-produit.html\">\n        <div class=\"bn mono\">Pijler 04</div>\n        <h3>Product &amp; rendabiliteit</h3>\n        <p>Een aanbod filmen dat niet constant is, betekent iets beloven wat u niet waarmaakt. Constante kwaliteit, prijs en marge regelt u eerst in het product.</p>\n        <span class=\"lk\">Ontdek de pijler Product &amp; rendabiliteit <span>→</span></span>\n      </a>"
+  }
+ ],
+ "nl/pole-gestion.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/nl/pole-produit.html\">\n        <div class=\"bn mono\">Pijler 04</div>\n        <h3>Product &amp; rendabiliteit</h3>\n        <p>De vloer verkoopt het aanbod, maar dat moet ook iets opbrengen. Prijzen, constantie van de dienstverlening en de marge per product: dat is de pijler Product.</p>\n        <span class=\"lk\">Ontdek de pijler Product &amp; rendabiliteit <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">De rendabiliteit van uw aanbod, de marges per product of dienst, het prijsbeleid en de kostprijzen horen bij de <a href=\"/nl/pole-produit.html\" class=\"gold\">pijler Product &amp; rendabiliteit</a>.</p>"
+  }
+ ],
+ "nl/creation-site-restaurant-luxembourg.html": [
+  {
+   "quoi": "ligne renvoi pôle 04",
+   "html": "\n          <li>De rendabiliteit van het aanbod, de prijzen, de marges en de kostprijsberekening: pijler <a href=\"/nl/pole-produit.html\" class=\"gold\">Product</a></li>"
+  }
+ ],
+ "pt/index.html": [
+  {
+   "quoi": "carte pôle 04",
+   "html": "\n        <a class=\"lev p04 reveal d1\" href=\"/pt/pole-produit.html\" aria-label=\"Polo 04 · Produto &amp; rentabilidade\">\n          <div class=\"lev-bignum\">04</div>\n          <div class=\"lev-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18h18\"/><path d=\"M5 18a7 7 0 0 1 14 0\"/><path d=\"M12 8V6\"/><circle cx=\"12\" cy=\"4.5\" r=\"1\"/></svg></div>\n          <div class=\"num\">Polo 04</div>\n          <h3>Produto &amp; rentabilidade</h3>\n          <div class=\"lev-tech\">Oferta</div>\n          <div class=\"lev-kicker\">Devolver regularidade ao que vende e margem aos seus preços, produto a produto.</div>\n          <div class=\"lev-svc\">\n            <span>Auditoria de produto</span><span>Regularidade</span><span>Arquitetura da oferta</span><span>Margens por produto</span><span>Custos de produção</span><span>Processos padronizados</span><span>Controlo de qualidade</span>\n          </div>\n          <div class=\"lev-foot\">\n            <span class=\"lev-devis\"><strong>Sob orçamento</strong></span>\n            <span class=\"lev-go\" aria-hidden=\"true\">→</span>\n          </div>\n        </a>"
+  }
+ ],
+ "pt/pole-digital.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/pt/pole-produit.html\">\n        <div class=\"bn mono\">Polo 04</div>\n        <h3>Produto &amp; rentabilidade</h3>\n        <p>Tornar a sua oferta visível online é bom. Que seja cumprida no dia a dia e gere margem, isso é com o polo Produto.</p>\n        <span class=\"lk\">Descobrir o polo Produto &amp; rentabilidade <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">A rentabilidade da oferta, as margens por serviço, os preços de custo e as fichas de custo de produção são do <a href=\"/pt/pole-produit.html\" class=\"gold\">polo Produto &amp; rentabilidade</a>.</p>"
+  }
+ ],
+ "pt/pole-contenu.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/pt/pole-produit.html\">\n        <div class=\"bn mono\">Polo 04</div>\n        <h3>Produto &amp; rentabilidade</h3>\n        <p>Filmar uma oferta irregular é prometer o que não consegue cumprir. Regularidade, preço e margem resolvem-se primeiro no produto.</p>\n        <span class=\"lk\">Descobrir o polo Produto &amp; rentabilidade <span>→</span></span>\n      </a>"
+  }
+ ],
+ "pt/pole-gestion.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/pt/pole-produit.html\">\n        <div class=\"bn mono\">Polo 04</div>\n        <h3>Produto &amp; rentabilidade</h3>\n        <p>O terreno vende a oferta, mas é preciso que ela renda. Preços, regularidade da prestação e margem por produto: é o polo Produto.</p>\n        <span class=\"lk\">Descobrir o polo Produto &amp; rentabilidade <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">A rentabilidade da sua oferta, as margens por produto ou serviço, a política de preços e os preços de custo são do <a href=\"/pt/pole-produit.html\" class=\"gold\">polo Produto &amp; rentabilidade</a>.</p>"
+  }
+ ],
+ "pt/creation-site-restaurant-luxembourg.html": [
+  {
+   "quoi": "ligne renvoi pôle 04",
+   "html": "\n          <li>A rentabilidade da oferta, os preços, as margens e o cálculo dos custos: polo <a href=\"/pt/pole-produit.html\" class=\"gold\">Produto</a></li>"
+  }
+ ],
+ "es/index.html": [
+  {
+   "quoi": "carte pôle 04",
+   "html": "\n        <a class=\"lev p04 reveal d1\" href=\"/es/pole-produit.html\" aria-label=\"Área 04 · Producto y rentabilidad\">\n          <div class=\"lev-bignum\">04</div>\n          <div class=\"lev-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18h18\"/><path d=\"M5 18a7 7 0 0 1 14 0\"/><path d=\"M12 8V6\"/><circle cx=\"12\" cy=\"4.5\" r=\"1\"/></svg></div>\n          <div class=\"num\">Área 04</div>\n          <h3>Producto y rentabilidad</h3>\n          <div class=\"lev-tech\">Oferta</div>\n          <div class=\"lev-kicker\">Devolver la regularidad a lo que vende y el margen a sus precios, producto a producto.</div>\n          <div class=\"lev-svc\">\n            <span>Auditoría de producto</span><span>Regularidad</span><span>Arquitectura de la oferta</span><span>Márgenes por producto</span><span>Costes de producción</span><span>Procesos estandarizados</span><span>Control de calidad</span>\n          </div>\n          <div class=\"lev-foot\">\n            <span class=\"lev-devis\"><strong>Previo presupuesto</strong></span>\n            <span class=\"lev-go\" aria-hidden=\"true\">→</span>\n          </div>\n        </a>"
+  }
+ ],
+ "es/pole-digital.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/es/pole-produit.html\">\n        <div class=\"bn mono\">Área 04</div>\n        <h3>Producto y rentabilidad</h3>\n        <p>Hacer visible su oferta en internet está bien. Que se cumpla en el día a día y que deje margen, eso es el área Producto.</p>\n        <span class=\"lk\">Descubrir el área Producto y rentabilidad <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">La rentabilidad de la oferta, los márgenes por servicio, los precios de coste y las fichas de costes de producción corresponden al <a href=\"/es/pole-produit.html\" class=\"gold\">área Producto y rentabilidad</a>.</p>"
+  }
+ ],
+ "es/pole-contenu.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/es/pole-produit.html\">\n        <div class=\"bn mono\">Área 04</div>\n        <h3>Producto y rentabilidad</h3>\n        <p>Grabar una oferta irregular es prometer lo que no cumple. Regularidad, precios y margen se resuelven primero en el producto.</p>\n        <span class=\"lk\">Descubrir el área Producto y rentabilidad <span>→</span></span>\n      </a>"
+  }
+ ],
+ "es/pole-gestion.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/es/pole-produit.html\">\n        <div class=\"bn mono\">Área 04</div>\n        <h3>Producto y rentabilidad</h3>\n        <p>El terreno vende la oferta, pero además tiene que ser rentable. Precios, regularidad del servicio prestado y margen por producto: eso es el área Producto.</p>\n        <span class=\"lk\">Descubrir el área Producto y rentabilidad <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">La rentabilidad de su oferta, los márgenes por producto o servicio, la política de precios y los costes de producción corresponden al <a href=\"/es/pole-produit.html\" class=\"gold\">área Producto y rentabilidad</a>.</p>"
+  }
+ ],
+ "es/creation-site-restaurant-luxembourg.html": [
+  {
+   "quoi": "ligne renvoi pôle 04",
+   "html": "\n          <li>La rentabilidad de la oferta, los precios, los márgenes y el cálculo de costes: área <a href=\"/es/pole-produit.html\" class=\"gold\">Producto</a></li>"
+  }
+ ],
+ "it/index.html": [
+  {
+   "quoi": "carte pôle 04",
+   "html": "\n        <a class=\"lev p04 reveal d1\" href=\"/it/pole-produit.html\" aria-label=\"Polo 04 · Prodotto &amp; redditività\">\n          <div class=\"lev-bignum\">04</div>\n          <div class=\"lev-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18h18\"/><path d=\"M5 18a7 7 0 0 1 14 0\"/><path d=\"M12 8V6\"/><circle cx=\"12\" cy=\"4.5\" r=\"1\"/></svg></div>\n          <div class=\"num\">Polo 04</div>\n          <h3>Prodotto &amp; redditività</h3>\n          <div class=\"lev-tech\">Offerta</div>\n          <div class=\"lev-kicker\">Riportare costanza in ciò che vendete e margine nei vostri prezzi, prodotto dopo prodotto.</div>\n          <div class=\"lev-svc\">\n            <span>Audit prodotto</span><span>Costanza</span><span>Architettura dell’offerta</span><span>Margini per prodotto</span><span>Costi di produzione</span><span>Procedure standardizzate</span><span>Controllo qualità</span>\n          </div>\n          <div class=\"lev-foot\">\n            <span class=\"lev-devis\"><strong>Su preventivo</strong></span>\n            <span class=\"lev-go\" aria-hidden=\"true\">→</span>\n          </div>\n        </a>"
+  }
+ ],
+ "it/pole-digital.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/it/pole-produit.html\">\n        <div class=\"bn mono\">Polo 04</div>\n        <h3>Prodotto &amp; redditività</h3>\n        <p>Rendere la vostra offerta visibile online va bene. Che sia mantenuta ogni giorno e che generi margine, è il compito del polo Prodotto.</p>\n        <span class=\"lk\">Scoprite il polo Prodotto &amp; redditività <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">La redditività dell’offerta, i margini per prestazione, i prezzi di costo e le schede dei costi di produzione rientrano nel <a href=\"/it/pole-produit.html\" class=\"gold\">polo Prodotto &amp; redditività</a>.</p>"
+  }
+ ],
+ "it/pole-contenu.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/it/pole-produit.html\">\n        <div class=\"bn mono\">Polo 04</div>\n        <h3>Prodotto &amp; redditività</h3>\n        <p>Filmare un’offerta incostante significa promettere ciò che non mantenete. Costanza, prezzi e margine si sistemano prima nel prodotto.</p>\n        <span class=\"lk\">Scoprite il polo Prodotto &amp; redditività <span>→</span></span>\n      </a>"
+  }
+ ],
+ "it/pole-gestion.html": [
+  {
+   "quoi": "passerelle pôle 04",
+   "html": "\n      <a class=\"bridge reveal d3\" href=\"/it/pole-produit.html\">\n        <div class=\"bn mono\">Polo 04</div>\n        <h3>Prodotto &amp; redditività</h3>\n        <p>Il campo vende l’offerta, ma questa deve anche rendere. Prezzi, costanza della prestazione e margine per prodotto: è il polo Prodotto.</p>\n        <span class=\"lk\">Scoprite il polo Prodotto &amp; redditività <span>→</span></span>\n      </a>"
+  },
+  {
+   "quoi": "renvoi pôle 04",
+   "html": "\n          <p class=\"fam-promise\" style=\"margin-top:22px\">La redditività della vostra offerta, i margini per prodotto o servizio, la politica dei prezzi e i costi di produzione rientrano nel <a href=\"/it/pole-produit.html\" class=\"gold\">polo Prodotto &amp; redditività</a>.</p>"
+  }
+ ],
+ "it/creation-site-restaurant-luxembourg.html": [
+  {
+   "quoi": "ligne renvoi pôle 04",
+   "html": "\n          <li>La redditività dell’offerta, i prezzi, i margini e il calcolo dei costi: polo <a href=\"/it/pole-produit.html\" class=\"gold\">Prodotto</a></li>"
+  }
+ ],
+ "404.html": [
+  {
+   "quoi": "lien 404",
+   "html": " · <a href=\"/pole-produit.html\">Produit</a>"
+  }
+ ],
+ "sitemap.xml": [
+  {
+   "quoi": "entrée sitemap",
+   "html": "\n  <url>\n    <loc>https://splice-agency.com/pole-produit.html</loc>\n    <lastmod>2026-12-05</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>"
+  },
+  {
+   "quoi": "entrée sitemap",
+   "html": "\n  <url>\n    <loc>https://splice-agency.com/en/pole-produit.html</loc>\n    <lastmod>2026-12-16</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"
+  },
+  {
+   "quoi": "entrée sitemap",
+   "html": "\n  <url>\n    <loc>https://splice-agency.com/lb/pole-produit.html</loc>\n    <lastmod>2026-12-16</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"
+  },
+  {
+   "quoi": "entrée sitemap",
+   "html": "\n  <url>\n    <loc>https://splice-agency.com/de/pole-produit.html</loc>\n    <lastmod>2026-12-16</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"
+  },
+  {
+   "quoi": "entrée sitemap",
+   "html": "\n  <url>\n    <loc>https://splice-agency.com/nl/pole-produit.html</loc>\n    <lastmod>2026-12-16</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"
+  },
+  {
+   "quoi": "entrée sitemap",
+   "html": "\n  <url>\n    <loc>https://splice-agency.com/pt/pole-produit.html</loc>\n    <lastmod>2026-12-16</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"
+  },
+  {
+   "quoi": "entrée sitemap",
+   "html": "\n  <url>\n    <loc>https://splice-agency.com/es/pole-produit.html</loc>\n    <lastmod>2026-12-16</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"
+  },
+  {
+   "quoi": "entrée sitemap",
+   "html": "\n  <url>\n    <loc>https://splice-agency.com/it/pole-produit.html</loc>\n    <lastmod>2026-12-16</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"
+  }
+ ]
+}
