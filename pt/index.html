@@ -335,7 +335,7 @@ body.intro-lock{overflow:hidden}
 .partners-track>a:focus-visible{outline:2px solid var(--accent);outline-offset:7px}
 /* Legend’S : logo officiel au cerf posé sur un médaillon à la couleur de leur charte (vert #183D32, liseré or) */
 .partners-track img.medal-legends{max-height:clamp(84px,10.4vw,122px);max-width:clamp(84px,10.4vw,122px);box-sizing:border-box;border-radius:50%;padding:clamp(12px,1.55vw,18px);background:radial-gradient(circle at 50% 42%,#24574a 0%,#183D32 55%,#0f2a22 100%);border:1px solid rgba(197,164,109,.5);opacity:1}
-.partners-viewport.scrolling .partners-track{justify-content:flex-start;animation:partnersScroll 34s linear infinite}
+.partners-viewport.scrolling .partners-track{justify-content:flex-start;animation:none}
 .partners-viewport.scrolling:hover .partners-track{animation-play-state:paused}
 @keyframes partnersScroll{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 .partners-viewport.scrolling .partners-track{will-change:transform;backface-visibility:hidden}
@@ -730,7 +730,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
         <div class="founder"><div class="m-avatar" style="--fx:36%;--sc:1.5;--fy:26%"><picture><source type="image/webp" srcset="/assets/portrait-hugo-480.webp"><img src="/assets/portrait-hugo.jpg" width="496" height="1168" alt="Hugo Ressel, cofundador da SPLICE" loading="lazy" decoding="async"></picture></div><div class="m-name">Hugo Ressel</div><div class="m-role">Cofundador · Digital &amp; Operações</div></div>
         <div class="founder"><div class="m-avatar" style="--fx:65%;--sc:1.5;--fy:23%"><picture><source type="image/webp" srcset="/assets/portrait-dylan-480.webp"><img src="/assets/portrait-dylan.jpg" width="496" height="1168" alt="Dylan Canlers, cofundador da SPLICE" loading="lazy" decoding="async"></picture></div><div class="m-name">Dylan Canlers</div><div class="m-role">Cofundador · Comercial &amp; Gestão</div></div>
         <div class="founder"><div class="m-avatar" style="--fx:50%;--sc:1;--fy:50%"><picture><source type="image/webp" srcset="/assets/portrait-jonathan-v4-480.webp"><img src="/assets/portrait-jonathan-v4.jpg" width="480" height="480" alt="Jonathan De Haro, diretor da SPLICE" loading="lazy" decoding="async"></picture></div><div class="m-name">Jonathan De Haro</div><div class="m-role">Diretor · Desenvolvimento &amp; Parcerias</div></div>
-        <div class="founder"><div class="m-avatar" style="--fx:50%;--sc:1.2;--fy:42%"><picture><source type="image/webp" srcset="/assets/portrait-yanki-480.webp"><img src="/assets/portrait-yanki.jpg" width="480" height="480" alt="Yanki, Especialista 360° em redes sociais" loading="lazy" decoding="async"></picture></div><div class="m-name">Yanki</div><div class="m-role">Especialista 360° em redes sociais</div></div>
+        <div class="founder"><div class="m-avatar" style="--fx:50%;--sc:1.2;--fy:42%"><picture><source type="image/webp" srcset="/assets/portrait-yanki-v2-480.webp"><img src="/assets/portrait-yanki-v2.jpg" width="480" height="480" alt="Yanki, Especialista 360° em redes sociais" loading="lazy" decoding="async"></picture></div><div class="m-name">Yanki</div><div class="m-role">Especialista 360° em redes sociais</div></div>
       </div>
           </div>
   </section>
@@ -1166,36 +1166,63 @@ form.addEventListener('submit',async e=>{
   }
 });
 
-/* bandes partenaires (une par catégorie) : défilement seulement si les logos dépassent la largeur,
-   sinon ils restent centrés. Vitesse constante quelle que soit la longueur. */
+/* bandes partenaires : défilement CONTINU piloté image par image. La position n'est jamais remise
+   à zéro : si la bande est recalculée (redimensionnement, logos chargés), elle garde sa place et enchaîne.
+   Assez de copies sont ajoutées pour couvrir toute la largeur, la boucle est donc invisible. */
 (function(){
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  const SPEED=85; /* pixels par seconde */
+  const bands=[];
   document.querySelectorAll('.partners-viewport').forEach(function(vp){
     const track=vp.querySelector('.partners-track'); if(!track) return;
-    function apply(){
-      vp.classList.remove('scrolling'); track.style.animationDuration='';
+    const originals=[...track.children];
+    const b={vp:vp,track:track,on:false,x:0,period:0,visible:true,hover:false};
+    b.build=function(){
       track.querySelectorAll('[data-clone]').forEach(n=>n.remove());
+      vp.classList.remove('scrolling'); track.style.transform='';
+      b.on=false;
       if(reduce.matches) return;
-      if(track.scrollWidth > vp.clientWidth + 1){
-        [...track.children].forEach(n=>{
-          const c=n.cloneNode(true); c.setAttribute('data-clone',''); c.setAttribute('aria-hidden','true');
-          if(c.tagName==='A') c.tabIndex=-1;
-          c.querySelectorAll('a').forEach(a=>a.tabIndex=-1);
-          c.querySelectorAll('img').forEach(i=>i.alt='');
-          track.appendChild(c);
-        });
-        vp.classList.add('scrolling');
-        track.style.animationDuration=Math.max(16,Math.round(track.scrollWidth/2/85))+'s';
-      }
-    }
-    /* on ne recalcule que si la LARGEUR change : sur iPhone, la barre d'adresse qui se replie déclenche des resize en hauteur qui faisaient sauter les bandes */
+      const w=track.scrollWidth;
+      if(w<=vp.clientWidth+1) return;
+      vp.classList.add('scrolling');
+      const copies=Math.ceil(vp.clientWidth/w)+1;
+      for(let k=0;k<copies;k++) originals.forEach(function(n){
+        const c=n.cloneNode(true); c.setAttribute('data-clone',''); c.setAttribute('aria-hidden','true');
+        if(c.tagName==='A') c.tabIndex=-1;
+        c.querySelectorAll('a').forEach(a=>a.tabIndex=-1);
+        c.querySelectorAll('img').forEach(i=>{i.alt='';i.loading='eager';});
+        track.appendChild(c);
+      });
+      b.period=track.querySelector('[data-clone]').offsetLeft;
+      b.x=b.period?b.x%b.period:0; b.on=b.period>0;
+      track.style.transform='translate3d('+(-b.x)+'px,0,0)';
+    };
+    bands.push(b);
     let lastW=innerWidth;
-    addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;apply();}}); reduce.addEventListener('change',apply);
-    /* bande hors écran : animation en pause, aucune charge pour le navigateur */
-    if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>vp.classList.toggle('off',!e.isIntersecting)),{rootMargin:'120px 0px'}).observe(vp);}
-    track.querySelectorAll('img').forEach(i=>{if(!i.complete) i.addEventListener('load',apply,{once:true})});
-    if(document.readyState==='complete') apply(); else addEventListener('load',apply);
+    addEventListener('resize',function(){if(innerWidth!==lastW){lastW=innerWidth;b.build();}});
+    reduce.addEventListener('change',b.build);
+    /* un logo qui finit de charger : on remesure la période SANS remettre la bande à zéro */
+    track.addEventListener('load',function(){
+      if(!b.on){b.build();return;}
+      const c=track.querySelector('[data-clone]'); if(c&&c.offsetLeft){b.period=c.offsetLeft;b.x=b.x%b.period;}
+    },true);
+    vp.addEventListener('mouseenter',function(){b.hover=true;});
+    vp.addEventListener('mouseleave',function(){b.hover=false;});
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){es.forEach(function(e){b.visible=e.isIntersecting;});},{rootMargin:'150px 0px'}).observe(vp);
   });
+  function init(){bands.forEach(b=>b.build());}
+  if(document.readyState==='complete') init(); else addEventListener('load',init);
+  let last=performance.now();
+  function tick(t){
+    const dt=Math.min(64,t-last)/1000; last=t;
+    for(const b of bands){
+      if(!b.on||!b.visible||b.hover) continue;
+      b.x=(b.x+SPEED*dt)%b.period;
+      b.track.style.transform='translate3d('+(-b.x)+'px,0,0)';
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
 })();
 
 
