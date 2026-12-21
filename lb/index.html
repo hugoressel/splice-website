@@ -327,8 +327,6 @@ body.intro-lock{overflow:hidden}
 .partners-track>a{display:block;line-height:0;border-radius:3px}
 .partners-track>a:hover img,.partners-track>img:hover{opacity:1;transform:translateY(-3px)}
 .partners-track>a:focus-visible{outline:2px solid var(--accent);outline-offset:7px}
-/* clients ajoutés à la bannière sous forme de noms (en attendant leurs logos) */
-.partners-track>.pt-brand{display:block;white-space:nowrap;font-family:'Syne',sans-serif;font-weight:700;font-size:clamp(19px,2.1vw,27px);letter-spacing:.01em;line-height:1;color:var(--text-primary);opacity:.85}
 /* Legend’S : logo officiel au cerf posé sur un médaillon à la couleur de leur charte (vert #183D32, liseré or) */
 .partners-track img.medal-legends{max-height:clamp(84px,10.4vw,122px);max-width:clamp(84px,10.4vw,122px);box-sizing:border-box;border-radius:50%;padding:clamp(12px,1.55vw,18px);background:radial-gradient(circle at 50% 42%,#24574a 0%,#183D32 55%,#0f2a22 100%);border:1px solid rgba(197,164,109,.5);opacity:1}
 .partners-viewport.scrolling .partners-track{justify-content:flex-start;animation:partnersScroll 34s linear infinite}
@@ -418,6 +416,18 @@ nav{top:var(--lang-h) !important}
 .kc-refs{margin:14px 0 0;font-size:13px;color:var(--text-secondary)}
 .kc-refs b{color:var(--accent);font-weight:500}
 @media (max-width:620px){.kilian-card{grid-template-columns:1fr;justify-items:start}}
+
+/* ====== PARTENAIRES PAR CATÉGORIE : une bannière par famille, logos de marques sur cartouche blanc ====== */
+.pcat{margin-top:clamp(26px,3.4vw,40px)}
+.pcat:first-of-type{margin-top:0}
+.pcat-lbl{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--text-secondary);margin:0 0 14px}
+.partners-track>.brand-tile{display:flex;align-items:center;justify-content:center;width:clamp(128px,13vw,168px);height:clamp(64px,6.4vw,82px);padding:clamp(10px,1.1vw,14px) clamp(14px,1.5vw,20px);background:#FFFFFF;border-radius:6px;box-shadow:0 6px 18px rgba(5,4,2,.45);flex:none}
+.partners-track>.brand-tile img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;opacity:1}
+.partners-track>.brand-tile:hover img{transform:none}
+.pcat-outil .pt-tag{display:none}
+.partners-track>.brand-tile--planetsushi{background:#263643;padding:4px}
+.pcat-outil .partners-track>a.pt-tool{padding-left:0}
+.pcat-outil .partners-track>a.pt-tool::before{display:none}
 
 /* ====== STORY (Pourquoi SPLICE) ====== */
 .story h2{margin-bottom:34px}
@@ -860,11 +870,12 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <section id="partenaires" class="partners">
     <div class="wrap">
       <div class="partners-head reveal"><i aria-hidden="true"></i><span class="eyebrow">Partner</span><i aria-hidden="true"></i></div>
-      <div class="partners-row reveal d1">
+      <div class="pcat pcat-resto reveal d1">
+        <p class="pcat-lbl">Restauratioun & Iessen</p>
+        <div class="partners-row">
         <span class="partners-cap" aria-hidden="true"></span>
-        <div class="partners-viewport" id="partnersViewport">
-        <div class="partners-track" id="partnersTrack">
-          <!-- Legend’S : site officiel legends-restaurant.lu (mis en ligne en décembre 2026), logo officiel au cerf. -->
+        <div class="partners-viewport">
+        <div class="partners-track">
           <a href="https://legends-restaurant.lu/" target="_blank" rel="noopener">
             <img class="medal-legends" src="/assets/partners/legends-restaurant.webp" alt="Legend’S Restaurant &amp; Chalet, Schifflange" width="320" height="320" loading="lazy" decoding="async">
           </a>
@@ -874,30 +885,83 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
           <a href="https://latabledugolf.lu" target="_blank" rel="noopener">
             <img src="/assets/partners/latabledugolf.webp" alt="La Table du Golf by Ercan" width="560" height="260" loading="lazy" decoding="async">
           </a>
+          <span class="brand-tile brand-tile--planetsushi"><img src="/assets/partners/marques/planetsushi.webp" alt="Planet Sushi" width="300" height="265" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/tropicana.webp" alt="Tropicana" width="200" height="103" loading="lazy" decoding="async"></span>
+        </div>
+        </div>
+        <span class="partners-cap r" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="pcat pcat-mode reveal d1">
+        <p class="pcat-lbl">Moud & Commerce</p>
+        <div class="partners-row">
+        <span class="partners-cap" aria-hidden="true"></span>
+        <div class="partners-viewport">
+        <div class="partners-track">
+          <span class="brand-tile"><img src="/assets/partners/marques/galeries.webp" alt="Galeries Lafayette" width="498" height="240" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/leclerc.svg" alt="E.Leclerc" width="120" height="29" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/footlocker.svg" alt="Foot Locker" width="182" height="29" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/courir.svg" alt="Courir" width="307" height="149" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/wethenew.svg" alt="Wethenew" width="132" height="20" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/backmarket.webp" alt="Back Market" width="477" height="240" loading="lazy" decoding="async"></span>
+        </div>
+        </div>
+        <span class="partners-cap r" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="pcat pcat-mobilite reveal d1">
+        <p class="pcat-lbl">Mobilitéit & Reesen</p>
+        <div class="partners-row">
+        <span class="partners-cap" aria-hidden="true"></span>
+        <div class="partners-viewport">
+        <div class="partners-track">
+          <span class="brand-tile"><img src="/assets/partners/marques/citroen.svg" alt="Citroën" width="850" height="829" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/sncf.svg" alt="SNCF Connect" width="130" height="64" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/heetch.svg" alt="Heetch" width="228" height="42" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/aircaraibes.svg" alt="Air Caraïbes" width="234" height="32" loading="lazy" decoding="async"></span>
+        </div>
+        </div>
+        <span class="partners-cap r" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="pcat pcat-tech reveal d1">
+        <p class="pcat-lbl">Tech, Musek & Fräizäit</p>
+        <div class="partners-row">
+        <span class="partners-cap" aria-hidden="true"></span>
+        <div class="partners-viewport">
+        <div class="partners-track">
+          <span class="brand-tile"><img src="/assets/partners/marques/bouygues.svg" alt="Bouygues Telecom" width="865" height="270" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/xiaomi.svg" alt="Xiaomi" width="512" height="512" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/sonymusic.svg" alt="Sony Music" width="856" height="797" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/warner.svg" alt="Warner Music Group" width="149" height="58" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/bandai.svg" alt="Bandai" width="14" height="13" loading="lazy" decoding="async"></span>
+          <span class="brand-tile"><img src="/assets/partners/marques/bmc.webp" alt="Blanc Manger Coco" width="567" height="240" loading="lazy" decoding="async"></span>
+        </div>
+        </div>
+        <span class="partners-cap r" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="pcat pcat-sante reveal d1">
+        <p class="pcat-lbl">Gesondheet, Immobilien & Servicer</p>
+        <div class="partners-row">
+        <span class="partners-cap" aria-hidden="true"></span>
+        <div class="partners-viewport">
+        <div class="partners-track">
           <a href="https://letzsmile.lu" target="_blank" rel="noopener">
             <img class="wordmark" src="/assets/partners/letzsmile.svg" alt="LetzSmile Dental, Zänndokterpraxis zu Stroossen" width="268" height="55" loading="lazy" decoding="async">
           </a>
-          <!-- Clients de Kilian, ajoutés à la demande de Hugo (21/12/2026) -->
-          <span class="pt-brand">Citroën</span>
-          <span class="pt-brand">SNCF Connect</span>
-          <span class="pt-brand">Galeries Lafayette</span>
-          <span class="pt-brand">SeLoger</span>
-          <span class="pt-brand">E.Leclerc</span>
-          <span class="pt-brand">Bouygues Telecom</span>
-          <span class="pt-brand">Tropicana</span>
-          <span class="pt-brand">Heetch</span>
-          <span class="pt-brand">Xiaomi</span>
-          <span class="pt-brand">Sony Music</span>
-          <span class="pt-brand">Warner Music Group</span>
-          <span class="pt-brand">Planet Sushi</span>
-          <span class="pt-brand">Foot Locker</span>
-          <span class="pt-brand">Courir</span>
-          <span class="pt-brand">Wethenew</span>
-          <span class="pt-brand">Air Caraïbes</span>
-          <span class="pt-brand">Bandai</span>
-          <span class="pt-brand">Back Market</span>
-          <span class="pt-brand">Blanc Manger Coco</span>
-          <!-- PARTENAIRE OUTIL (pas un client) : cartouche clair + étiquette -->
+          <span class="brand-tile"><img src="/assets/partners/marques/seloger.svg" alt="SeLoger" width="103" height="40" loading="lazy" decoding="async"></span>
+        </div>
+        </div>
+        <span class="partners-cap r" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="pcat pcat-outil reveal d1">
+        <p class="pcat-lbl">Tool-Partner</p>
+        <div class="partners-row">
+        <span class="partners-cap" aria-hidden="true"></span>
+        <div class="partners-viewport">
+        <div class="partners-track">
           <a class="pt-tool" href="https://www.skello.io/lu" target="_blank" rel="noopener" aria-label="Skello entdecken (neien Tab)" title="Skello, d’Léisung fir de Planning an d’Gestioun vun der Equipe, déi mir de Restaurateure recommandéieren.">
             <span class="pt-cart"><img src="/assets/partners/skello.svg" alt="Skello" width="108" height="32" loading="lazy" decoding="async"></span>
             <span class="pt-tag">Tool-Partner</span>
@@ -905,6 +969,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
         </div>
         </div>
         <span class="partners-cap r" aria-hidden="true"></span>
+        </div>
       </div>
       <div class="partners-award reveal d2">
         <span class="pa-tag">Auszeechnung 2026</span>
@@ -1098,39 +1163,32 @@ form.addEventListener('submit',async e=>{
   }
 });
 
-/* bande partenaires : on ne fait défiler que si les logos dépassent la largeur,
-   sinon ils restent centrés. Ajouter des logos suffit à activer le défilement. */
+/* bandes partenaires (une par catégorie) : défilement seulement si les logos dépassent la largeur,
+   sinon ils restent centrés. Vitesse constante quelle que soit la longueur. */
 (function(){
-  const vp=document.getElementById('partnersViewport');
-  if(!vp) return;
-  const track=vp.querySelector('.partners-track');
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-  function apply(){
-    vp.classList.remove('scrolling');
-    track.querySelectorAll('[data-clone]').forEach(n=>n.remove());
-    if(reduce.matches) return;
-    if(track.scrollWidth > vp.clientWidth + 1){
-      /* on duplique les éléments de premier niveau (liens compris) pour boucler sans saut.
-         Les clones sortent du parcours clavier et des lecteurs d'écran. */
-      [...track.children].forEach(n=>{
-        const c=n.cloneNode(true);
-        c.setAttribute('data-clone','');
-        c.setAttribute('aria-hidden','true');
-        if(c.tagName==='A') c.tabIndex=-1;
-        const img=c.tagName==='IMG'?c:c.querySelector('img');
-        if(img) img.alt='';
-        track.appendChild(c);
-      });
-      vp.classList.add('scrolling');
-      /* vitesse constante (environ 55 px/s) quelle que soit la longueur de la bande */
-      track.style.animationDuration=Math.max(30,Math.round(track.scrollWidth/2/55))+'s';
+  document.querySelectorAll('.partners-viewport').forEach(function(vp){
+    const track=vp.querySelector('.partners-track'); if(!track) return;
+    function apply(){
+      vp.classList.remove('scrolling'); track.style.animationDuration='';
+      track.querySelectorAll('[data-clone]').forEach(n=>n.remove());
+      if(reduce.matches) return;
+      if(track.scrollWidth > vp.clientWidth + 1){
+        [...track.children].forEach(n=>{
+          const c=n.cloneNode(true); c.setAttribute('data-clone',''); c.setAttribute('aria-hidden','true');
+          if(c.tagName==='A') c.tabIndex=-1;
+          c.querySelectorAll('a').forEach(a=>a.tabIndex=-1);
+          c.querySelectorAll('img').forEach(i=>i.alt='');
+          track.appendChild(c);
+        });
+        vp.classList.add('scrolling');
+        track.style.animationDuration=Math.max(24,Math.round(track.scrollWidth/2/55))+'s';
+      }
     }
-  }
-  addEventListener('resize',apply);
-  reduce.addEventListener('change',apply);
-  /* logos en chargement différé : leur vraie largeur n'est connue qu'une fois chargés, on recalcule alors */
-  track.querySelectorAll('img').forEach(i=>{if(!i.complete) i.addEventListener('load',apply,{once:true})});
-  if(document.readyState==='complete') apply(); else addEventListener('load',apply);
+    addEventListener('resize',apply); reduce.addEventListener('change',apply);
+    track.querySelectorAll('img').forEach(i=>{if(!i.complete) i.addEventListener('load',apply,{once:true})});
+    if(document.readyState==='complete') apply(); else addEventListener('load',apply);
+  });
 })();
 
 
