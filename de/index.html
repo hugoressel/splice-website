@@ -444,6 +444,13 @@ nav{top:var(--lang-h) !important}
 .pcat-outil .partners-track>a.pt-tool{padding-left:0}
 .pcat-outil .partners-track>a.pt-tool::before{display:none}
 
+/* zone des logos sur fond blanc pleine largeur : les logos défilent directement sur le blanc */
+.pcats-zone{background:#FFFFFF;margin:0 calc(50% - 50vw);padding:clamp(36px,5vw,64px) calc(50vw - 50%);}
+.pcats-zone .pcat-lbl{color:#6B6256}
+.pcats-zone .partners-track>.brand-tile{background:transparent;border-radius:0}
+.pcats-zone .partners-viewport.scrolling::before{background:linear-gradient(90deg,#FFFFFF,rgba(255,255,255,0))}
+.pcats-zone .partners-viewport.scrolling::after{background:linear-gradient(270deg,#FFFFFF,rgba(255,255,255,0))}
+.pcats-zone .partners-cap{opacity:.9}
 /* ====== STORY (Pourquoi SPLICE) ====== */
 .story h2{margin-bottom:34px}
 .story-body{max-width:62ch}
@@ -874,7 +881,8 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <!-- PARTENAIRES (bande défilante : le défilement s'active seul dès que les logos dépassent la largeur) -->
   <section id="partenaires" class="partners">
     <div class="wrap">
-      <div class="partners-head reveal"><i aria-hidden="true"></i><span class="eyebrow">Partner</span><i aria-hidden="true"></i></div>
+      <div class="partners-head reveal"><i aria-hidden="true"></i><span class="eyebrow">Sie haben uns vertraut</span><i aria-hidden="true"></i></div>
+      <div class="pcats-zone">
       <div class="pcat pcat-resto reveal d1">
         <p class="pcat-lbl">Gastronomie & Lebensmittel</p>
         <div class="partners-row">
@@ -972,6 +980,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
         </div>
         <span class="partners-cap r" aria-hidden="true"></span>
         </div>
+      </div>
       </div>
       <div class="partners-award reveal d2">
         <span class="pa-tag">Auszeichnung 2026</span>
