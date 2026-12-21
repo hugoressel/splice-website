@@ -446,7 +446,18 @@ nav{top:var(--lang-h) !important}
 
 /* zone des logos sur fond blanc pleine largeur : les logos défilent directement sur le blanc */
 .pcats-zone{background:#FFFFFF;margin:0 calc(50% - 50vw);padding:clamp(36px,5vw,64px) calc(50vw - 50%);}
-.pcats-zone .pcat-lbl{color:#6B6256}
+.pcats-zone{position:relative;overflow:hidden;counter-reset:pcat;
+  background:#FFFFFF;
+  box-shadow:inset 0 1px 0 rgba(200,169,110,.55),inset 0 -1px 0 rgba(200,169,110,.55)}
+/* filigrane SPLICE en contour doré, très discret */
+.pcats-zone::before{content:"SPLICE";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(120px,24vw,380px);letter-spacing:.04em;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(200,169,110,.2);white-space:nowrap;pointer-events:none;z-index:0}
+.pcats-zone>.pcat{position:relative;z-index:1}
+/* titres de catégorie : numéro dans un rond or + filets dorés de part et d'autre */
+.pcats-zone .pcat-lbl{display:flex;align-items:center;justify-content:center;gap:12px;color:#8A6D3B;font-weight:600}
+.pcats-zone .pcat-lbl::before{counter-increment:pcat;content:counter(pcat,decimal-leading-zero);flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;border:1px solid rgba(200,169,110,.7);color:#B08F4F;font-size:9.5px;letter-spacing:0;background:#FFFFFF}
+.pcats-zone .pcat-lbl::after{content:"";flex:none;width:clamp(24px,6vw,80px);height:1px;background:linear-gradient(90deg,#C8A96E,rgba(200,169,110,0))}
+.pcats-zone .pcat-lbl{position:relative}
+.pcats-zone .pcat{padding-top:6px}
 .pcats-zone .partners-track>.brand-tile{background:transparent;border-radius:0}
 .pcats-zone .partners-viewport.scrolling::before{background:linear-gradient(90deg,#FFFFFF,rgba(255,255,255,0))}
 .pcats-zone .partners-viewport.scrolling::after{background:linear-gradient(270deg,#FFFFFF,rgba(255,255,255,0))}
