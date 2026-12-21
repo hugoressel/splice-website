@@ -404,6 +404,21 @@ nav{top:var(--lang-h) !important}
 @media (max-width:900px){.lang-sw{margin-left:auto;margin-right:14px}}
 .foot-langs{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
 .foot-langs a{color:var(--text-secondary)}.foot-langs a:hover,.foot-langs a[aria-current]{color:var(--accent)}
+/* Kilian, créateur de contenu partenaire : carte mise en avant sous l'équipe */
+.kilian-card{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,3vw,36px);align-items:center;border:1px solid rgba(200,169,110,.32);border-radius:8px;padding:clamp(22px,3vw,34px);background:linear-gradient(135deg,rgba(200,169,110,.07),rgba(22,16,9,.9) 55%)}
+.kc-photo{width:clamp(104px,12vw,140px);height:clamp(104px,12vw,140px);border-radius:50%;overflow:hidden;border:1px solid rgba(200,169,110,.45);box-shadow:0 0 0 6px rgba(200,169,110,.06)}
+.kc-photo picture,.kc-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.kc-lead{margin:0 0 14px;font-size:13.5px;color:var(--text-secondary)}
+.kc-eye{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.kc-name{font-family:'Syne',sans-serif;font-weight:700;font-size:clamp(24px,2.6vw,30px);line-height:1.1}
+.kc-role{margin-top:6px;font-size:14px;color:var(--text-primary);opacity:.9}
+.kc-bio{margin:12px 0 0;font-size:14.5px;line-height:1.7;color:var(--text-secondary);max-width:70ch}
+.kc-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.kc-chips li{font-size:12.5px;color:var(--text-primary);border:1px solid rgba(200,169,110,.28);border-radius:999px;padding:6px 13px}
+.kc-refs{margin:14px 0 0;font-size:13px;color:var(--text-secondary)}
+.kc-refs b{color:var(--accent);font-weight:500}
+@media (max-width:620px){.kilian-card{grid-template-columns:1fr;justify-items:start}}
+
 /* ====== STORY (Pourquoi SPLICE) ====== */
 .story h2{margin-bottom:34px}
 .story-body{max-width:62ch}
@@ -690,9 +705,17 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
         <div class="founder"><div class="m-avatar" style="--fx:65%;--sc:1.5;--fy:23%"><picture><source type="image/webp" srcset="/assets/portrait-dylan-480.webp"><img src="/assets/portrait-dylan.jpg" width="496" height="1168" alt="Dylan Canlers, cofondatore di SPLICE" loading="lazy" decoding="async"></picture></div><div class="m-name">Dylan Canlers</div><div class="m-role">Cofondatore · Commerciale &amp; Gestione</div></div>
         <div class="founder"><div class="m-avatar" style="--fx:50%;--sc:1;--fy:50%"><picture><source type="image/webp" srcset="/assets/portrait-jonathan-v4-480.webp"><img src="/assets/portrait-jonathan-v4.jpg" width="480" height="480" alt="Jonathan De Haro, direttore di SPLICE" loading="lazy" decoding="async"></picture></div><div class="m-name">Jonathan De Haro</div><div class="m-role">Direttore · Sviluppo &amp; Partnership</div></div>
       </div>
-      <div class="specialists reveal d3">
-        <span class="sp-lbl">Rete di specialisti</span>
-        <span class="sp-txt">Dirigiamo, restiamo responsabili del controllo e della performance delle leve che attiviamo, e coinvolgiamo gli specialisti giusti quando serve, come <b>Kilian</b>, regista passato da Sparkle, che ha firmato contenuti per grandi marchi.</span>
+      <div class="kilian-card reveal d3">
+        <div class="kc-photo"><picture><source type="image/webp" srcset="/assets/portrait-kilian-480.webp"><img src="/assets/portrait-kilian.jpg" width="480" height="480" alt="Kilian, content creator e partner di SPLICE" loading="lazy" decoding="async"></picture></div>
+        <div class="kc-body">
+          <p class="kc-lead">Coinvolgiamo gli specialisti giusti quando serve. Per i contenuti, è Kilian.</p>
+          <div class="kc-eye">Content creator · Partner di SPLICE</div>
+          <div class="kc-name">Kilian</div>
+          <div class="kc-role">Esperto 360° di strategia digitale e contenuti</div>
+          <p class="kc-bio">Costruisce l’identità dei vostri social dalla A alla Z: strategia, creazione, pubblicazione, engagement. Regista passato da Sparkle, ha firmato contenuti per grandi marchi.</p>
+          <ul class="kc-chips"><li>Gestione dei social</li><li>Creazione di contenuti</li><li>Campagne pubblicitarie</li><li>Report mensile</li></ul>
+          <p class="kc-refs">Si sono affidati a lui: <b>Galeries Lafayette</b>, <b>Citroën</b>, <b>SNCF Connect</b> e oltre 100 clienti.</p>
+        </div>
       </div>
     </div>
   </section>
