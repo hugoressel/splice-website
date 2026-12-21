@@ -483,6 +483,17 @@ nav{top:var(--lang-h) !important}
 .pcats-zone .pz-plane>.pcat:first-child{margin-top:0}
 .pcats-zone .pcat-lbl{margin-bottom:clamp(24px,3vw,40px)}
 .pcats-zone .partners-track>*{margin-right:clamp(56px,7vw,112px)}
+/* ====== PÔLE 03 = SPÉCIALITÉ RESTAURATION EN OPTION ====== */
+.lev-opt-head{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;margin:clamp(30px,4vw,52px) 0 4px}
+.lev-opt-head .lo-tag{display:inline-flex;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.lev-opt-head .lo-tag::before,.lev-opt-head .lo-tag::after{content:"";width:clamp(30px,6vw,80px);height:1px;background:linear-gradient(90deg,rgba(200,169,110,0),#C8A96E)}
+.lev-opt-head .lo-tag::after{background:linear-gradient(270deg,rgba(200,169,110,0),#C8A96E)}
+.lev-opt-head p{margin:0;max-width:60ch;font-size:14.5px;line-height:1.6;color:var(--text-secondary)}
+.lev.lev-option{grid-column:1/-1;position:relative;border:1px solid rgba(200,169,110,.55) !important;background:linear-gradient(135deg,rgba(200,169,110,.12),rgba(22,16,9,.92) 45%) !important;box-shadow:0 0 0 6px rgba(200,169,110,.05),0 24px 60px rgba(5,4,2,.5)}
+.lev.lev-option{--pole:#C8A96E;--pole-rgb:200,169,110}
+.lev-option .lo-badge{position:absolute;top:20px;right:20px;z-index:3;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#0B0A08;background:var(--accent);padding:6px 11px;border-radius:2px}
+.lev-option .lev-bignum{right:120px}
+@media(max-width:700px){.lev-option .lev-bignum{display:none}.lev-option h3{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:normal;word-break:normal}}
 /* ====== STORY (Pourquoi SPLICE) ====== */
 .story h2{margin-bottom:34px}
 .story-body{max-width:62ch}
@@ -792,7 +803,7 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
   <section id="leviers">
     <div class="wrap">
       <div class="s-label reveal">Nos pôles</div>
-      <h2 class="s-title reveal d1">Trois pôles. Une seule mission :<br>faire grandir votre établissement.</h2>
+      <h2 class="s-title reveal d1">Deux pôles. Une seule mission :<br>faire grandir votre établissement.</h2>
       <p class="s-sub reveal d2">On active seulement ce dont votre établissement a besoin, dans l’ordre qui a du sens pour vous. Prix d’entrée affichés, devis précis après diagnostic.</p>
       <div class="lev-grid">
         <a class="lev p01 reveal d1" href="pole-digital.html" aria-label="Pôle 01 · Visibilité &amp; présence">
@@ -825,15 +836,16 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
             <span class="lev-go" aria-hidden="true">→</span>
           </div>
         </a>
-        <a class="lev p03 reveal d3" href="pole-gestion.html" aria-label="Pôle 03 · Gestion et pilotage">
+        <div class="lev-opt-head reveal d2"><span class="lo-tag">En option · Spécialité restauration</span><p>Pour les restaurants uniquement : notre métier d’origine. Un accompagnement terrain qui s’ajoute aux deux pôles.</p></div>
+          <a class="lev p03 lev-option reveal d3" data-option="Option" href="pole-gestion.html" aria-label="Pôle 03 · Gestion restaurant et pilotage"><span class="lo-badge">Option</span>
           <div class="lev-bignum">03</div>
           <div class="lev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></div>
           <div class="num">Pôle 03</div>
-          <h3>Gestion et pilotage</h3>
+          <h3>Gestion restaurant et pilotage</h3>
           <div class="lev-tech">Gestion</div>
           <div class="lev-kicker">Transformer une visite en expérience qu’on veut revivre et recommander.</div>
           <div class="lev-svc">
-            <span>Formation managers</span><span>Formation équipes</span><span>Recrutement</span><span>Vente additionnelle</span><span>Organisation du travail</span><span>Pilotage terrain</span>
+            <span>Formation managers</span><span>Formation serveurs</span><span>Recrutement</span><span>Vente additionnelle</span><span>Organisation du service</span><span>Pilotage terrain</span>
           </div>
           <div class="lev-foot">
             <span class="lev-devis">À partir de<strong>2&nbsp;200&nbsp;€<em>&nbsp;HT /mois</em></strong></span>
