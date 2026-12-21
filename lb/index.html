@@ -318,8 +318,14 @@ body.intro-lock{overflow:hidden}
 .partners-note b{color:var(--text-primary);font-weight:400}
 .partners-viewport{overflow:hidden;position:relative}
 /* fondu des bords réservé au défilement : en rangée fixe il effacerait les logos extrêmes */
-.partners-viewport.scrolling{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.partners-track{display:flex;align-items:center;justify-content:center;gap:clamp(34px,4.4vw,64px);width:max-content;margin:0 auto}
+/* fondu des bords par deux voiles en dégradé (bien plus léger qu’un mask-image sur une bande animée) */
+.partners-viewport.scrolling::before,.partners-viewport.scrolling::after{content:"";position:absolute;top:0;bottom:0;width:11%;z-index:2;pointer-events:none}
+.partners-viewport.scrolling::before{left:0;background:linear-gradient(90deg,var(--canvas),rgba(11,10,8,0))}
+.partners-viewport.scrolling::after{right:0;background:linear-gradient(270deg,var(--canvas),rgba(11,10,8,0))}
+.partners-track{display:flex;align-items:center;justify-content:center;width:max-content;margin:0 auto}
+/* espacement porté par chaque logo (et non gap) : la copie de la bande commence pile à 50 %, la boucle ne saute plus */
+.partners-track>*{margin-right:clamp(34px,4.4vw,64px)}
+.partners-viewport:not(.scrolling) .partners-track>*:last-child{margin-right:0}
 /* hauteur ET largeur plafonnées : un logo large ne doit pas écraser un logo carré */
 .partners-track img{max-height:clamp(70px,8.6vw,100px);max-width:clamp(146px,19vw,208px);width:auto;height:auto;object-fit:contain;display:block;opacity:.9;transition:opacity .35s var(--ease),transform .35s var(--ease)}
 /* logo purement typographique et très horizontal : plus large, moins haut, sinon il paraît minuscule */
