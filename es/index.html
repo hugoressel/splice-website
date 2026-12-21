@@ -327,6 +327,8 @@ body.intro-lock{overflow:hidden}
 .partners-track>a{display:block;line-height:0;border-radius:3px}
 .partners-track>a:hover img,.partners-track>img:hover{opacity:1;transform:translateY(-3px)}
 .partners-track>a:focus-visible{outline:2px solid var(--accent);outline-offset:7px}
+/* clients ajoutés à la bannière sous forme de noms (en attendant leurs logos) */
+.partners-track>.pt-brand{display:block;white-space:nowrap;font-family:'Syne',sans-serif;font-weight:700;font-size:clamp(19px,2.1vw,27px);letter-spacing:.01em;line-height:1;color:var(--text-primary);opacity:.85}
 /* Legend’S : logo officiel au cerf posé sur un médaillon à la couleur de leur charte (vert #183D32, liseré or) */
 .partners-track img.medal-legends{max-height:clamp(84px,10.4vw,122px);max-width:clamp(84px,10.4vw,122px);box-sizing:border-box;border-radius:50%;padding:clamp(12px,1.55vw,18px);background:radial-gradient(circle at 50% 42%,#24574a 0%,#183D32 55%,#0f2a22 100%);border:1px solid rgba(197,164,109,.5);opacity:1}
 .partners-viewport.scrolling .partners-track{justify-content:flex-start;animation:partnersScroll 34s linear infinite}
@@ -402,20 +404,6 @@ nav{top:var(--lang-h) !important}
 @media (max-width:900px){.lang-sw{margin-left:auto;margin-right:14px}}
 .foot-langs{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
 .foot-langs a{color:var(--text-secondary)}.foot-langs a:hover,.foot-langs a[aria-current]{color:var(--accent)}
-/* références de Kilian (créateur de contenu) : marques citées par leur nom, attribuées à Kilian et non à SPLICE */
-.kilian-refs{margin:clamp(34px,4.4vw,52px) auto 0;text-align:center}
-.kr-head{margin:0 0 18px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--text-secondary)}
-.kr-head b{color:var(--accent);font-weight:500}
-.kr-viewport{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.kr-row{display:flex;width:max-content;animation:krScroll 60s linear infinite}
-.kr-viewport:hover .kr-row{animation-play-state:paused}
-.kr-track{display:flex;align-items:center;list-style:none;margin:0;padding:0}
-.kr-track li{display:flex;align-items:center;white-space:nowrap;font-family:'Syne',sans-serif;font-weight:700;font-size:clamp(17px,1.9vw,23px);letter-spacing:.01em;color:var(--text-primary);opacity:.82}
-.kr-track li::after{content:"";width:5px;height:5px;margin:0 clamp(20px,2.6vw,34px);transform:rotate(45deg);background:var(--accent);opacity:.7}
-@keyframes krScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.kr-note{margin:16px auto 0;max-width:60ch;font-size:12.5px;line-height:1.6;color:var(--text-secondary);opacity:.85}
-@media (prefers-reduced-motion:reduce){.kr-viewport{-webkit-mask-image:none;mask-image:none}.kr-row{animation:none;width:auto}.kr-track{flex-wrap:wrap;justify-content:center;row-gap:10px}.kr-track[aria-hidden]{display:none}}
-
 /* ====== STORY (Pourquoi SPLICE) ====== */
 .story h2{margin-bottom:34px}
 .story-body{max-width:62ch}
@@ -866,6 +854,26 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
           <a href="https://letzsmile.lu" target="_blank" rel="noopener">
             <img class="wordmark" src="/assets/partners/letzsmile.svg" alt="LetzSmile Dental, clínica dental en Strassen" width="268" height="55" loading="lazy" decoding="async">
           </a>
+          <!-- Clients de Kilian, ajoutés à la demande de Hugo (21/12/2026) -->
+          <span class="pt-brand">Citroën</span>
+          <span class="pt-brand">SNCF Connect</span>
+          <span class="pt-brand">Galeries Lafayette</span>
+          <span class="pt-brand">SeLoger</span>
+          <span class="pt-brand">E.Leclerc</span>
+          <span class="pt-brand">Bouygues Telecom</span>
+          <span class="pt-brand">Tropicana</span>
+          <span class="pt-brand">Heetch</span>
+          <span class="pt-brand">Xiaomi</span>
+          <span class="pt-brand">Sony Music</span>
+          <span class="pt-brand">Warner Music Group</span>
+          <span class="pt-brand">Planet Sushi</span>
+          <span class="pt-brand">Foot Locker</span>
+          <span class="pt-brand">Courir</span>
+          <span class="pt-brand">Wethenew</span>
+          <span class="pt-brand">Air Caraïbes</span>
+          <span class="pt-brand">Bandai</span>
+          <span class="pt-brand">Back Market</span>
+          <span class="pt-brand">Blanc Manger Coco</span>
           <!-- PARTENAIRE OUTIL (pas un client) : cartouche clair + étiquette -->
           <a class="pt-tool" href="https://www.skello.io/lu" target="_blank" rel="noopener" aria-label="Descubrir Skello (nueva pestaña)" title="Skello, la solución de planificación y gestión de equipos que recomendamos a los restauradores.">
             <span class="pt-cart"><img src="/assets/partners/skello.svg" alt="Skello" width="108" height="32" loading="lazy" decoding="async"></span>
@@ -874,12 +882,6 @@ footer{border-top:1px solid var(--accent-muted);padding:50px 40px;display:flex;j
         </div>
         </div>
         <span class="partners-cap r" aria-hidden="true"></span>
-      </div>
-      <!-- RÉFÉRENCES DE KILIAN : clients de Kilian (créateur de contenu), pas de SPLICE. Libellé explicite obligatoire. -->
-      <div class="kilian-refs reveal d2">
-        <p class="kr-head">Confiaron en <b>Kilian</b>, nuestro creador de contenido</p>
-        <div class="kr-viewport"><div class="kr-row"><ul class="kr-track"><li>Citroën</li><li>SNCF Connect</li><li>Galeries Lafayette</li><li>SeLoger</li><li>E.Leclerc</li><li>Bouygues Telecom</li><li>Tropicana</li><li>Heetch</li><li>Xiaomi</li><li>Sony Music</li><li>Warner Music Group</li><li>Planet Sushi</li><li>Foot Locker</li><li>Courir</li><li>Wethenew</li><li>Air Caraïbes</li><li>Bandai</li><li>Back Market</li><li>Blanc Manger Coco</li></ul><ul class="kr-track" aria-hidden="true"><li>Citroën</li><li>SNCF Connect</li><li>Galeries Lafayette</li><li>SeLoger</li><li>E.Leclerc</li><li>Bouygues Telecom</li><li>Tropicana</li><li>Heetch</li><li>Xiaomi</li><li>Sony Music</li><li>Warner Music Group</li><li>Planet Sushi</li><li>Foot Locker</li><li>Courir</li><li>Wethenew</li><li>Air Caraïbes</li><li>Bandai</li><li>Back Market</li><li>Blanc Manger Coco</li></ul></div></div>
-        <p class="kr-note">Marcas para las que Kilian ha creado contenido, antes y fuera de SPLICE.</p>
       </div>
       <div class="partners-award reveal d2">
         <span class="pa-tag">Distinción 2026</span>
@@ -1098,6 +1100,8 @@ form.addEventListener('submit',async e=>{
         track.appendChild(c);
       });
       vp.classList.add('scrolling');
+      /* vitesse constante (environ 55 px/s) quelle que soit la longueur de la bande */
+      track.style.animationDuration=Math.max(30,Math.round(track.scrollWidth/2/55))+'s';
     }
   }
   addEventListener('resize',apply);
